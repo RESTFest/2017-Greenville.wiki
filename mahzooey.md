@@ -1,1 +1,0 @@
-Brandee Shin is a Product Manager at Capital One. Her professional focus is financial technology and services(Fintech!)  Before joining Capital One, she worked at PayPal doing a number of things all merchant related.  Her personal "focus" goes all over the place from cryptocurrency and video games to sci-fi and shisha.  

@@ -1,1 +1,0 @@
-The slides for this talk [[are now available on SlideShare|http://www.slideshare.net/rzazueta/the-five-api-monetization-models-rob-zazueta-restfest-2016]].
