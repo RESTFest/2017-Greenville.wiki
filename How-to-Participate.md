@@ -4,15 +4,15 @@ This serves as a simple step-by-step guide on how to get involved in this year's
 
 ## Steps
 
-1. Register as an attendee here: https://2016.restfest.org/us/
+1. Register as an attendee here: https://2017.restfest.org/us/
 
-2. Create a people page in the [wiki](https://github.com/RESTFest/2016-Greenville/wiki) for yourself: 
+2. Create a people page in the [wiki](https://github.com/RESTFest/2017-Greenville/wiki) for yourself: 
 
-   Start by creating a new page on the wiki [here](https://github.com/RESTFest/2016-Greenville/wiki/_new), with your name as the title. Then introduce yourself briefly and propose your ideas for talks you're interested in giving. "How To..." talks are encouraged as well as "How Do I?" talks. 
+   Start by creating a new page on the wiki [here](https://github.com/RESTFest/2017-Greenville/wiki/_new), with your name as the title. Then introduce yourself briefly and propose your ideas for talks you're interested in giving. "How To..." talks are encouraged as well as "How Do I?" talks. 
 
    Each talk proposal should include a title and short abstract (250 words or less). You may also indicate if you would like the talk to be a Lightning Talk  (Five Slides in Five Minutes), or a longer “Featured” talk (30 minutes).
 
-3. Add your name to the [People](https://github.com/RESTFest/2016-Greenville/wiki/People) page by editing it on the wiki, and link it to your people page.
+3. Add your name to the [People](https://github.com/RESTFest/2017-Greenville/wiki/People) page by editing it on the wiki, and link it to your people page.
 
 4. Sign up on the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/rest-fest) and introduce yourself to the group! :)
 
