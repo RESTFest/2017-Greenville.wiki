@@ -1,1 +1,0 @@
-API setup of comics.org
