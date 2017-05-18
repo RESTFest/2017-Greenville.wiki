@@ -2,17 +2,10 @@
 
 When are you showing up? Add your travel details here so others can find you: [[My Travel Plans|Travelers]]
 
-*Venue address:*
-**101 N Main St.
-3rd Floor
-Greenville, SC**
-
-
 ## Lodging
 
 There are a number of hotels in the Greenville, SC area. You can use this map link to start looking:
 
-* [Aloft REST Fest Discount Registration](https://www.starwoodmeeting.com/Book/restfestgreenville2016)
 * [Greenville Area Hotels](http://g.mamund.com/restfest-greenville-hotels)
 
 ## By Plane
