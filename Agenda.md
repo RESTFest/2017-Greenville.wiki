@@ -2,10 +2,25 @@
 
 *NOTE* : All times are estimated, all subject to change. Feel free to edit this agenda as needed and that includes adding your talk in any open slot.
 
+### Wednesday [[Pre-Fest Workshop|Pre-Fest Workshop]]
+
+ * 8:30 - 9:00 : Welcome, Breakfast
+ * 9:00 - 9:45 : What is REST?
+ * 9:45 - 10:30 : Designing a REST API
+ * 10:30 - 11:00 : Break
+ * 11:00 - 11:45 : Implementing a REST Server
+ * 11:45 - 12:30 : Validating your REST Server
+ * 12:30 - 1:30 : **Lunch**
+ * 1:30 - 2:15 : The Basics of a REST Client
+ * 2:15 - 3:00 : Designing a REST Client
+ * 3:00 - 3:30 : Break
+ * 3:30 - 4:15 : Implementing a REST Client
+ * 4:15 - 5:00 : Validating your REST Client
+
 ### Thursday [[HackDay|HackDay]]
 
  * 8:30 - 9:00 : Welcome, Breakfast
- * 9:00 - 9:30 : Project Pitches
+ * 9:00 - 9:30 : **The Challenges of Open Data APIs**: Introduction to Open Data APIs and specific projects for the hack day that will help the Open Data ecosystem
  * 9:30 - 10:00 : Form Teams
  * 10:00 - 12:30 : Hack Session
  * 12:30 - 1:30 : **Lunch**
