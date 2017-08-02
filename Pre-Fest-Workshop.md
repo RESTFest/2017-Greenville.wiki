@@ -1,4 +1,7 @@
 # Pre-Fest Workshop
+
+_With **Shelby Switzer** and **Mike Amundsen**_
+
 This year we are holding a pre-fest workshop for anyone new to REST or hypermedia. The workshop will introduce you to the basics of REST, with a combination of fun presentations, discussion, and hands-on hypermedia projects. You’ll come away from the day’s event with a better understanding of REST and hypermedia, the knowledge to build a REST Service and a REST/Hypermedia Client, and a working example of a running REST service and Hypermedia client.
 
 This workshop is on Wednesday, September 13.
