@@ -1,4 +1,4 @@
-# Pre-Fest Workshop
+# Pre-Fest REST API Workshop
 
 _With **Shelby Switzer** and **Mike Amundsen**_
 
