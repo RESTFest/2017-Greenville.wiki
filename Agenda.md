@@ -55,8 +55,6 @@
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-
  * 3:45 - 4:00 - **Break**
  * 4:00 - 5:00 : Final Talks and WrapUp
-
  * 6:00 - 9:00: **REST Fest After Party**
