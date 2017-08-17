@@ -9,4 +9,5 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 3. [[Shelby Switzer|Shelby-Switzer]]
 4. [[Ryan McAllen|Ryan McAllen]]
 5. [[Erik Wilde|dret]]
-6. Your name here!
+6. [[Steven Wade|stevenwadejr]]
+7. Your name here!
