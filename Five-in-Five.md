@@ -2,4 +2,4 @@ A "Five In Five" talk is really the same as a "[Lightning Talk](http://en.wikipe
 
 The thought is that everyone has at least five minutes of a talk in them!
 
-All you need to do is add one or more proposed Five-In-Five talks to your [People Page](speakers) and then add your name to the [Agenda](agenda) in one of the Five-in-Five slots.
+All you need to do is add one or more proposed Five-In-Five talks to your [People Page](People) and then add your name to the [Agenda](agenda) in one of the Five-in-Five slots.
