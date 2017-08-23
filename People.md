@@ -10,4 +10,5 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 4. [[Ryan McAllen|Ryan McAllen]]
 5. [[Erik Wilde|dret]]
 6. [[Steven Wade|Steven-Wade]]
+7. [[Owen Rubel|Owen-Rubel]]
 7. Your name here!
