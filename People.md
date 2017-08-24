@@ -11,4 +11,5 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 5. [[Erik Wilde|dret]]
 6. [[Steven Wade|Steven-Wade]]
 7. [[Owen Rubel|Owen-Rubel]]
-7. Your name here!
+8. [[Scott Smith|Scott-Smith]]
+9. Your name here!
