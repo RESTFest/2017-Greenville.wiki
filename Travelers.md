@@ -4,3 +4,4 @@ Add you travel plans so others can find you. You can use this page to co-ordinat
 
 |Name                          |Arriving  |Mode (Flight#)|Hotel               |Leaving   |
 |------------------------------|----------|--------------|--------------------|----------|
+|Scott Smith|9/13 Late|Car|Hyatt Regency|9/17 Early|
