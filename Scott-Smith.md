@@ -8,5 +8,5 @@ Scott Smith is a Senior Web Developer at NPR. He is the lead developer for NPR's
 * https://github.com/scottsmith130
 * https://linkedin.com/in/scottsmith130
 
-## Proposed Talks
+### Proposed Talks
 TBA
