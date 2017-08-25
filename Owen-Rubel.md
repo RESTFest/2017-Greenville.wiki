@@ -10,9 +10,11 @@ Owen Rubel is an original team member of Amazon (95-98) and the creator of API C
 ### Api Chaining(tm)
 API Chaining is a process invented by Owen Rubel in early 2013 that allows users to chain apis like one would a monad wherein the output from one call acts as the input to the next. But the secret to API Chaining is that it uses ONE REQUEST/RESPONSE for all the calls.
 
-No system can do this because when doing the redirect to the next call in the chain, they must issue a redirect which causes an additional request/response to be issued.
+No system can do this because when doing the redirect to the next call in the chain, they must issue a redirect which causes an additional request/response to be issued. 
 
 But through proper API abstraction, we will show how to do API chaining
+
+**NOTE:** A talk given by Mulesoft at RestFest 2016 on this IP claimed to show these improvements but did not since they were still doing **an additional request/response** with each api call.
 
 ### The New API Pattern
 The original API Pattern was designed in the 1970's for centralized architectures and was never designed for Distributed systems. This is because it binds its communication logic and/or data with business logic. As such it creates an 'architectural cross cutting concern' causing issues like dropped threads, duplication, entanglement, lack of synchronization, raised privileges, etc.
