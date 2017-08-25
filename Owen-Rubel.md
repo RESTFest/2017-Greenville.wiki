@@ -15,4 +15,8 @@ No system can do this because when doing the redirect to the next call in the ch
 But through proper API abstraction, we will show how to do API chaining
 
 ### The New API Pattern
-Description soon to come
+The original API Pattern was designed in the 1970's for centralized architectures and was never designed for Distributed systems. This is because it binds its communication logic and/or data with business logic. As such it creates an 'architectural cross cutting concern' causing issues like dropped threads, duplication, entanglement, lack of synchronization, raised privileges, etc.
+
+The New API Pattern solves this by abstracting the communication layer from the business logic so that I/O can be shared and synchronized across all services in your architecture.
+
+We will demo how you can do this, how it reduces code and improves speed and scale as well as solving above issues.
