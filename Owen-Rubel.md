@@ -22,3 +22,8 @@ The original API Pattern was designed in the 1970's for centralized architecture
 The New API Pattern solves this by abstracting the communication layer from the business logic so that I/O can be shared and synchronized across all services in your architecture.
 
 We will demo how you can do this, how it reduces code and improves speed and scale as well as solving above issues.
+
+### Why AWS API Gateway and Lambdas are NOT For You
+At the beginning of their launch, I was brought in to consult with the API manager for the AWS API Gateway team and talk to them about their tools. They wanted to ask me my opinion on their tools. 
+
+This talk is a brief overview of the analysis I gave to them, that they agreed was correct (from an internal view) and that people have since confirmed.
