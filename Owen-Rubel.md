@@ -23,6 +23,11 @@ The New API Pattern solves this by abstracting the communication layer from the 
 
 We will demo how you can do this, how it reduces code and improves speed and scale as well as solving above issues.
 
+### IOT API Management Server
+What if every IOT device could be an API Management server with CORS, Token management, Role management, JSON/XML parsing, etc. Well it's here!
+
+I'll demo'ing a FULL FEATURED Java API Management framework on a out of the box Raspberry Pi. Come check out what can be done on the tiniest architecture.
+
 ### Why AWS API Gateway and Lambdas are NOT For You ( Five in Five )
 At the beginning of their launch, I was brought in to consult with the API manager for the AWS API Gateway team and talk to them about their tools. They wanted to ask me my opinion on their tools. 
 
