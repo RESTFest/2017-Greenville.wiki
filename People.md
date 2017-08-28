@@ -12,4 +12,5 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 6. [[Steven Wade|Steven-Wade]]
 7. [[Owen Rubel|Owen-Rubel]]
 8. [[Scott Smith|Scott-Smith]]
-9. Your name here!
+9. [[Ronnie Mitra|Ronnie-Mitra]]
+10. Your name here!
