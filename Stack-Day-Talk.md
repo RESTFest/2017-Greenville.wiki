@@ -4,6 +4,6 @@ Stack Day Talks are medium-length talks (30-45 mins) that focus on tools, librar
 
 Similar to [Feature Talks](featured-talk), Stack Day Talks give you more time to get into the details of a library or coding pattern and even provide live demos. 
 
-If you want to do a Stack Day talk, add it to your [People Page](speakers) and add your talk to the [Agenda](agenda) on Friday.
+If you want to do a Stack Day talk, add it to your [People Page](People) and add your talk to the [Agenda](agenda) on Friday.
 
 Feel free to post questions on the [Mailing List](https://groups.google.com/forum/#!forum/rest-fest), too.
