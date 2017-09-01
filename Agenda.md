@@ -21,7 +21,7 @@ The Pre-Fest Workshop is a full-day hands-on event where attendees can learn the
 
 ### Thursday [[HackDay|HackDay]]
 
-HackDay is a chance for all RESTFest participants to join together an collaborate on one or more projects. This year's HackDay theme is Open Data and will be led by [[Shelby-Switzer]].  Whether your a developer, designer, deployment maven, documentation wizard, or just plain ready to help, we need all types this year to help build out real open data sites and projects.
+HackDay is a chance for all RESTFest participants to join together an collaborate on one or more projects. This year's HackDay theme is Open Data and will be led by [[Shelby-Switzer]].  Whether your a developer, designer, deployment maven, documentation wizard, or just plain ready to help, we need all types this year to help build out real open data sites and projects. We also start some of the [[Featured-Talk]] and [[Five-in-Five]] talks Friday afternoon.
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 9:30 : **The Challenges of Open Data APIs**: Introduction to Open Data APIs and specific projects for the hack day that will help the Open Data ecosystem
@@ -56,6 +56,8 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
  * 8:30 - 10:00 : [[Board Game Night|Board-Games]]
 
 ### Saturday, TalkDay ([[5in5|Five-in-Five]] & [[Feature Talks|Featured-Talk]])
+
+Today is when [[Everyone Talks and Everyone Listens]]. All attendees have the oppty to share their thoughts and ideas in an open, supportive and positive environment of collaboration.
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:00 : [[Feature Talks|Featured-Talk]]
