@@ -4,6 +4,8 @@
 
 ### Wednesday [[Pre-Fest Workshop|Pre-Fest Workshop]]
 
+The Pre-Fest Workshop is a full-day hands-on event where attendees can learn the details of building both back-end and front-end solutions for the Web. This year, the workshop is led by RESTFest alumni, [[Shelby-Switzer]] and [[Mike-Amundsen]]. 
+
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 9:45 : What is REST?
  * 9:45 - 10:30 : Designing a REST API
@@ -19,6 +21,8 @@
 
 ### Thursday [[HackDay|HackDay]]
 
+HackDay is a chance for all RESTFest participants to join together an collaborate on one or more projects. This year's HackDay theme is Open Data and will be led by [[Shelby-Switzer]].  Whether your a developer, designer, deployment maven, documentation wizard, or just plain ready to help, we need all types this year to help build out real open data sites and projects.
+
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 9:30 : **The Challenges of Open Data APIs**: Introduction to Open Data APIs and specific projects for the hack day that will help the Open Data ecosystem
  * 9:30 - 10:00 : Form Teams
@@ -29,6 +33,12 @@
  * 5:00 - 10:00 : [[GET /Greenville Crawl | Get-Greenville]]
 
 ### Friday, [[StackDay|StackDay]] & [[Keynote|Keynote]]
+
+StackDay is a chance for all of us to show off cool tools and libraries we use when working on the Web. If you'be built some tools, show them off! If you really enjoy working with some platform, libraries, or other tools we'd love to learn more about them and how you use them.
+
+Friday night is also when we host the [[Keynote]]. This year's talk is "Time to Redecentralise the Web" by [[Irina Bolychevsky|https://twitter.com/shevski]].
+
+Finally, Friday night is [[GameNight]]. Bring your family-friendly board games and card games for a night of fun.
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
