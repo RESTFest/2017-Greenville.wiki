@@ -59,6 +59,8 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
 
 Today is when [[Everyone Talks and Everyone Listens|WhatIsRESTFest#everyone-speaks-everyone-listens]]. All attendees have the oppty to share their thoughts and ideas in an open, supportive and positive environment of collaboration.
 
+We wrap up this year's RESTFest with our "RESTFest After Party" (details to come).
+
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:00 : [[Feature Talks|Featured-Talk]]
  * 10:00 - 10:15 : **Break**
