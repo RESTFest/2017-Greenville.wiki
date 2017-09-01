@@ -19,7 +19,7 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 13. [[Matthew Slesinski|Matthew-Slesinski]]
 14. [[Pamela Wood Browne|Pamela-Wood-Browne]]
 15. [[Doug Cone|Doug-Cone]]
-16. [[Doug Cone|Doug-Cone]]
+16. [[Thomas Cannon|Thomas-Cannon]]
 17. [[Shawn Schantz|Shawn-Schantz]]
 18. [[Matt Bishop|Matt-Bishop]]
 19. [[Shannon Falls|Shannon-Falls]]
