@@ -1,6 +1,9 @@
-## Welcome to RESTFest US (September 14-16, 2017)
+## Welcome to RESTFest US (September 13 + 14-16, 2017)
 
-**Location, Location, Location!** TBD
+#### Location
+<a href="https://www.google.com/maps/place/Clemson+University/@34.8513007,-82.4013277,17z/data=!4m13!1m7!3m6!1s0x8858311d67196105:0x5ebb10f7922fa108!2s1+Clemson+Ave,+Greenville,+SC+29611!3b1!8m2!3d34.8486551!4d-82.4442734!3m4!1s0x0:0xe5c1f9ca569a6d4e!8m2!3d34.8514648!4d-82.3988778">
+<address>Clemson University - <strong>1 N Main St. Greenville, SC</strong></address></a>
+Right in the heart of downtown Greenville!
 
 #### RESTFest 2017 Greenville Content
  * [[Agenda|Agenda]] - start here for Hack Day, Stack Day, 5in5's etc.
