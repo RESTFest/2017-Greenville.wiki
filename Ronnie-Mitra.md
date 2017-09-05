@@ -8,6 +8,6 @@ Ronnie Mitra is Director of API Design for CA Technologies, and part of CA's [AP
 
 ## Proposed Talks
 
-### Delicious Lashings of Nonsensensical Jibber Jabber [FiveInFive](FiveInFive)
-
+### A CRUD API Design tool [FiveInFive](FiveInFive)
+A quick demo of Rapido, a hobby project that might see the light of day.
 
