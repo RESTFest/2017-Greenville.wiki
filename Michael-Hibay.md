@@ -7,3 +7,13 @@ Where to find me:
 * https://blog.michaelhibay.com
 * http://github.com/hibaymj
 * https://www.linkedin.com/in/michael-hibay-362b2461
+
+## Proposed Talks
+
+### Featured[Featured-Talk](Featured-Talk)
+_subtitle_
+
+Description
+
+### FiveInFive [FiveInFive](FiveInFive)
+Description
