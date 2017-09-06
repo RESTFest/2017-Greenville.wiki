@@ -7,7 +7,7 @@ Owen Rubel is an original team member of Amazon (95-98) and the creator of API C
 
 ## Proposed Talks
 
-### Api Chaining (tm)
+### Api Chaining (tm) [StackDay](StackDay)
 API Chaining is a process invented by Owen Rubel in early 2013 that allows users to chain apis like one would a monad wherein the output from one call acts as the input to the next. But the secret to API Chaining is that it uses ONE REQUEST/RESPONSE for all the calls.
 
 No system can do this because when doing the redirect to the next call in the chain, they must issue a redirect which causes an additional request/response to be issued. 
@@ -21,7 +21,7 @@ The New API Pattern solves this by abstracting the communication layer from the 
 
 We will demo how you can do this, how it reduces code and improves speed and scale as well as solving above issues.
 
-### IOT API Management Server
+### IOT API Management Server [StackDay](StackDay)
 What if every IOT device could be an API Management server with CORS, Token management, Role management, JSON/XML parsing, etc. Well it's here!
 
 I'll be demo'ing a FULL FEATURED Java API Management framework on an out of the box Raspberry Pi. Come check out what can be done on the tiniest architecture.
