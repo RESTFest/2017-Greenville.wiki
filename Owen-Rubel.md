@@ -14,7 +14,7 @@ No system can do this because when doing the redirect to the next call in the ch
 
 But through proper API abstraction, we will show how to do API chaining
 
-### The New API Pattern
+### The New API Pattern [Featured-Talk](Featured-Talk)
 The original API Pattern was designed in the 1970's for centralized architectures and was never designed for Distributed systems. This is because it binds its communication logic and/or data with business logic. As such it creates an 'architectural cross cutting concern' causing issues like dropped threads, duplication, entanglement, lack of synchronization, raised privileges, etc.
 
 The New API Pattern solves this by abstracting the communication layer from the business logic so that I/O can be shared and synchronized across all services in your architecture.
@@ -26,7 +26,7 @@ What if every IOT device could be an API Management server with CORS, Token mana
 
 I'll be demo'ing a FULL FEATURED Java API Management framework on an out of the box Raspberry Pi. Come check out what can be done on the tiniest architecture.
 
-### Why AWS API Gateway and Lambdas are NOT For You ( Five in Five )
+### Why AWS API Gateway and Lambdas are NOT For You [FiveInFive](FiveInFive)
 At the beginning of their launch, I was brought in to consult with the API manager for the AWS API Gateway team and talk to them about their tools. They wanted to ask me my opinion on their tools. 
 
 This talk is a brief overview of the analysis I gave to them, that they agreed was correct (from an internal view) and that people have since confirmed.
