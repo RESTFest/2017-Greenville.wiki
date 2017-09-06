@@ -1,5 +1,3 @@
-## Chad Gray
-
 Chad is a Senior Software Engineer at [Trader Interactive](http://www.traderinteractive.com/) in Norfolk, VA.
 
  * http://twitter.com/chadicus78
