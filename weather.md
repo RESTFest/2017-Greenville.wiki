@@ -14,6 +14,10 @@ Get the geeky details here.
 
 http://www.nhc.noaa.gov/graphics_at1.shtml?cone
 
+#### Greenville-Spartanburg Airport Web Site
+Check in on the general status of GSP Airport
+
+http://www.gspairport.com/
 
 #### Check Your Flight Status
 This is a handy page for checking the status of flights in the US with an option to type in your carrier & flight number to see exactly how your booked flight may be affected by the weather or other airport delays.
