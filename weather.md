@@ -4,6 +4,11 @@ Hurricane Irma will be heading in our general direction early next week. We'll k
 
 Watch this page for news and, if you like, post your own updates at the bottom of the page to keep everyone informed.
 
+#### Regular Weather Updates
+The Weather Underground has a nice page for checking the Greenville, SC weather.
+
+https://www.wunderground.com/weather/us/sc/greenville
+
 #### Check Your Flight Status
 This is a handy page for checking the status of flights in the US with an option to type in your carrier & flight number to see exactly how your booked flight may be affected by the weather or other airport delays.
 
