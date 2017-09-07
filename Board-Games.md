@@ -4,4 +4,4 @@ Friday night is traditionally Board Game Night at RESTFest. Feel free to bring y
 
 If you'll be bringing a game, list it hear to help others plan/prepare:
 
- * Hive + all extensions
+ * Hive + all extensions - Michael Hibay
