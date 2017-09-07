@@ -5,7 +5,8 @@
 <address>Clemson University - <strong>1 N Main St. Greenville, SC</strong></address></a>
 Right in the heart of downtown Greenville!
 
-<span style="color:red;font-weight:bold">Hurricane Irma</span> will likely have a "knock-on effect" in Greenville, SC next week. But we don't expect much; just rain and some wind. We've set up a page in the wiki ([[Weather|weather]]) where you can watch the weather and, if you like, post your own travel updates to keep us all informed.
+#### Weather
+<span style="color:red"> **Hurricane Irma** </span> will likely have a "knock-on effect" in Greenville, SC next week. But we don't expect much; just rain and some wind. We've set up a page in the wiki ([[Weather|weather]]) where you can watch the weather and, if you like, post your own travel updates to keep us all informed.
 
 #### RESTFest 2017 Greenville Content
  * [[What Is RESTFest?|WhatIsRESTFest]]
