@@ -5,3 +5,4 @@ Add you travel plans so others can find you. You can use this page to co-ordinat
 |Name                          |Arriving            |Mode (Flight#)     |Hotel               |Leaving          |
 |------------------------------|--------------------|-------------------|--------------------|-----------------|
 |[[Scott Smith|Scott-Smith]]   |9/13 Late Wednesday |Car from Charlotte |Hyatt Regency       |9/17 Early Sunday|
+|[[Michael Hibay|Michael Hibay]]|9/13 Late Wednesday|Car from Philadelphia|Clarion Inn and Suites | 9/17 Early Sunday|
