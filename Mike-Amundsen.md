@@ -18,7 +18,7 @@ The speed of feature release for web and mobile apps continues to increase, but 
 
 ### Reflections on the REST Architectural Style and “Principled Design of the Modern Web Architecture” [FiveInFive](FiveInFive)
 In September 2017, Roy Fielding and his colleagues from University of California Irvine published a paper on the "...history, evolution, and shortcomings of REST." This Five-in-Five talk offers a quick review of this paper highlighting the background of REST, insights on the initial model, and some future developments in software architecture influenced by the REST approach.
-[Read the paper](mamund.site44.com/restfest/2017-09-reflections-on-rest-46310.pdf)
+[Read the paper](http://mamund.site44.com/restfest/2017-09-reflections-on-rest-46310.pdf)
 
 ### Three Types of Microservice Components [FiveInFive](FiveInFive)
 Talks about three different 'types' of microservices (Stateless, Persistence, and Aggregation) and why you need to design and implement each of them differently. Also reviews typical challenges of implementing components on a network including references to Michael Nygaard's _Fail-Fast_, _Circuit-Breaker_ and others patterns.
