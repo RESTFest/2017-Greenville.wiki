@@ -31,7 +31,7 @@ I'll be demo'ing a FULL FEATURED Java API Management framework on an out of the 
 
 Come check out what can be done on the tiniest architectures.
 
-### Why AWS API Gateway and Lambdas are NOT For You - [FiveInFive](FiveInFive)
-At the beginning of their launch, I was brought in to consult with the API manager for the AWS API Gateway team and talk to them about their tools. They wanted to ask me my opinion on their tools. 
+### Why to AVOID AWS API Gateway and Lambdas - [FiveInFive](FiveInFive)
+At the beginning of their launch, I was brought in to consult with the API manager for the AWS API Gateway team and talk to them about their NEW tools. They wanted to ask me my opinion and analysis. 
 
-This talk is a brief overview of the analysis I gave to them, that they agreed was correct (from an internal view) and that people have since confirmed.
+This talk is a brief overview of the analysis I gave to them, that they agreed was correct (from an internal view) and that external sources have since confirmed.
