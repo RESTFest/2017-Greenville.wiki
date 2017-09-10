@@ -21,7 +21,7 @@ The New API Pattern solves this by abstracting the communication layer from the 
 
 We will demo how you can do this, how it reduces code and improves speed and scale as well as solving above issues.
 
-### IOT API Management Server - [StackDay](StackDay)
+### IOT API Management Framework Demo - [StackDay](StackDay)
 What if every IOT device could be an API Management server with CORS, Token management, Role management, JSON/XML parsing, etc. Well it's here!
 
 I'll be demo'ing a FULL FEATURED Java API Management framework on an out of the box:
