@@ -24,7 +24,12 @@ We will demo how you can do this, how it reduces code and improves speed and sca
 ### IOT API Management Server - [StackDay](StackDay)
 What if every IOT device could be an API Management server with CORS, Token management, Role management, JSON/XML parsing, etc. Well it's here!
 
-I'll be demo'ing a FULL FEATURED Java API Management framework on an out of the box Raspberry Pi. Come check out what can be done on the tiniest architecture.
+I'll be demo'ing a FULL FEATURED Java API Management framework on an out of the box:
+
+* Raspberry Pi
+* TinkerBoard
+
+Come check out what can be done on the tiniest architectures.
 
 ### Why AWS API Gateway and Lambdas are NOT For You - [FiveInFive](FiveInFive)
 At the beginning of their launch, I was brought in to consult with the API manager for the AWS API Gateway team and talk to them about their tools. They wanted to ask me my opinion on their tools. 
