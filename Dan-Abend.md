@@ -5,6 +5,7 @@ Dan is a software development manager. He has over 30 years of software developm
 ## Proposed Talks
 
 ### 
+ * **Title:** Kanban in Software Development
  * **Type:** [[5in5|Five-In-Five]]
- * **Description**:  Kanban in Software Development
- * **Slides**: 
+ * **Description**:  How we use Kanban to achieve planning flexibility, shortened cycle times, and continuous deployment
+ * **Slides**: https://docs.google.com/presentation/d/1dn65EfnE59O20pm2YZHW4zfqkW5ReY5xOuu4xWAKD10/edit?usp=sharing
