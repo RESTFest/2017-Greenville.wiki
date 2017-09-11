@@ -6,6 +6,5 @@ Dan is a software development manager. He has over 30 years of software developm
 
 ### 
  * **Type:** [[5in5|Five-In-Five]]
- * **Level**: Beginner
- * **Description**:  
+ * **Description**:  Kanban in Software Development
  * **Slides**: 
