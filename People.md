@@ -38,3 +38,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 32. [[Brian Sletten|Brian-Sletten]]
 33. [[Miguel Quintero|Miguel Quintero]]
 34. [[Dan Abend|Dan-Abend]]
+35. [[Mitchell Mahoney|Mitchell-Mahoney]]
