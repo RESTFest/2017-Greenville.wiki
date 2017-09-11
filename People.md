@@ -37,3 +37,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 31. [[Andrew John Danelz|Andrew-John-Danelz]]
 32. [[Brian Sletten|Brian-Sletten]]
 33. [[Miguel Quintero|Miguel Quintero]]
+34. [[Dan Abend|Dan-Abend]]
