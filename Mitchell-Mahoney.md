@@ -4,4 +4,4 @@ Mitchell Mahoney is a Junior Developer at RTO National. He is eager to learn mor
 * GitHub - https://github.com/msmahon
 
 ## Proposed Talk
-TBD
+### [Dev tools you might now know about](https://docs.google.com/presentation/d/1XqUl5sHib28bR036FBkXSWlxDDsQkltpJ-GZWtxakd4/edit?usp=sharing)
