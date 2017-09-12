@@ -25,4 +25,4 @@ This is a handy page for checking the status of flights in the US with an option
 http://flightaware.com/miserymap/
 
 #### Updates From Attendees
-[Scott Smith](Scott-Smith): I will not be in attendance until Friday 9/15 due to family that will not have returned home yet after evacuating from Florida due to the hurricane. 
+[Scott Smith](Scott-Smith): I will not be in attendance until Friday 9/15, due to family that evacuated from Florida and currently staying at my house.
