@@ -10,11 +10,6 @@ Where to find me:
 
 ## Proposed Talks
 
-### Featured [Featured-Talk](Featured-Talk)
-_subtitle_
-
-Description
-
 ### Lets talk more human to our APIs [FiveInFive](FiveInFive)
 _hAPI conversations with our services_
 
