@@ -20,7 +20,7 @@ In the first part of my presentation, I'm going to use [Dredd](http://gihhub.com
 In the second part, I'd like to present a concept of testing API clients with a [validating mock](http://github.com/netmilk/apiary-mock) so the client implementation never gets out of sync with the API design the server implements.
 
 
-## Stack day discussion: Clients <> API specifiction <> Servers lifecycle
+## Stack day discussion: Client <> API specifiction <> Server lifecycle
 
 Life is all rainbows and ponnies when the server code, generated API description and even the clients live in one repoository owned by one team and they are deployed to one single environment. But it gets pretty complex and complicated when you want to start designing your APIs first, they eventualluy depend on each other, you have multiple API server implementation and you deploy them to miltiple environments - ideally often. Not to mention all the people involved, already existing processes and legacy code and infrastructure.
 
