@@ -5,7 +5,7 @@ I like this REST thing, and it's all [Mike](https://github.com/RESTFest/2017-Gre
 Where to find me:
 * https://twitter.com/hibaymj
 * https://blog.michaelhibay.com
-* http://github.com/hibaymj
+* https://github.com/hibaymj
 * https://www.linkedin.com/in/michael-hibay-362b2461
 
 ## Proposed Talks
