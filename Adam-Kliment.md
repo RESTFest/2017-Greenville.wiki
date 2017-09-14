@@ -13,9 +13,9 @@ Adam is the creator of [Dredd](http://github.com/apiaryio/dredd) - the lanugage 
 
 ## Stack day demo: Subscribe to the API design programatically
 
-In my presentation I'd like to present my approach how to achieve sustainable and breakless integrations by contract testing of API server and client in Continuous Integration.
+In my presentation I'd like to present my approach to achieving sustainable and breakless integrations by contract testing of API server and client in Continuous Integration.
 
-In the first part of my presentation, I'm going to use [Dredd](http://gihhub.com/apiaryio/dredd) - the API testing framework and show you how to make sure the API specification never gets out of sync with the API server implementation.
+In the first part of my presentation, I'm going to use [Dredd](http://gihhub.com/apiaryio/dredd) - the API testing framework and show you hands-on how to make sure the API specification never gets out of sync with the API server implementation.
 
 In the second part, I'd like to present a concept of testing API clients with a [validating mock](http://github.com/netmilk/apiary-mock) so the client implementation never gets out of sync with the API design the server implements.
 
