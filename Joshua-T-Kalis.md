@@ -2,9 +2,9 @@
 
 Joshua Kalis is a software nerd - UI/UX, JavaScript, API & REST - at [Quicken Loans](https://quickenloans.com).
 
-  * [@kalisjoshua](http://twitter.com/kalisjoshua)
-  * [kalisjoshua](https://github.com/kalisjoshua)
-  * [kalisjoshua.me](http://kalisjoshua.me/)
+  * Twitter - [@kalisjoshua](http://twitter.com/kalisjoshua)
+  * GitHub - [kalisjoshua](https://github.com/kalisjoshua)
+  * website - [kalisjoshua.me](http://kalisjoshua.me/)
 
 ## LuxUI
 
