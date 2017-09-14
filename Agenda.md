@@ -24,7 +24,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * Discussion or Tools Demo #3
  * 10:30 - 10:45 : **Break**
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
-   * [Clients <> API specifiction <> Servers lifecycle by Adam kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
+   * [Client <> API specifiction <> Server lifecycle by Adam kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
    * Discussion or Tools Demo #2
    * Discussion or Tools Demo #3
  * 12:30 - 1:30 : **Lunch**
