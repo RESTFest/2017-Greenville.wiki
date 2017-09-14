@@ -6,7 +6,7 @@ Joshua Kalis is a software nerd - UI/UX, JavaScript, API & REST - at [Quicken Lo
   * GitHub - [kalisjoshua](https://github.com/kalisjoshua)
   * website - [kalisjoshua.me](http://kalisjoshua.me/)
 
-## LuxUI
+## LuxUI (possible Feature talk)
 
 LuxUI is a web UI rendering framework. LuxUI translates API resources into fully interactive web applications. LuxUI empowers API developers to build consistent, well-structured, diverse UIs without ever needing to work in CSS, HTML, or JavaScript. LuxUI requires API responses to follow the Siren hypermedia standard with some additional restrictions (Siren+lux).
 
