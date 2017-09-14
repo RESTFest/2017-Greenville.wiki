@@ -10,12 +10,12 @@ Where to find me:
 
 ## Proposed Talks
 
-### Lets talk more human to our APIs [Featured Talk](Featured Talk)
+### Lets talk more human to our APIs [Featured Talk](Featured-Talk)
 _hAPI conversations with our services_
 
 We have begun to regress towards solutions with easier implementations at the expense of usability to solve difficult design problems in our APIs. Our cutting edge solutions are becoming increasingly user and consumer hostile. Instead of lowering the barrier to entry in software, we are building the walls even higher. It is time for hAPI conversations with our systems.
 
-### Stop burning your customers and users [Five In Five](Five In Five)
+### Stop burning your customers and users [Five In Five](Five-In-Five)
 _You don’t have any to spare._
 
 If your aren’t a hyper growth startup heading to a sale, you can’t afford to waste your relationship with any customers.  Grab a different playbook, take care of your current customers, and use organic growth to scale your business to ensure it will exist in five years.
