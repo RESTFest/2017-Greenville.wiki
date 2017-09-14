@@ -10,3 +10,5 @@ LuxUI is a web UI rendering framework. LuxUI translates API resources into fully
 ## REST Patterns
 
 There are some fairly obvious and common patterns in REST that those coming from SOAP seem to not embrace readily enough. REST to me is actually fairly simple from a modeling standpoint once these patterns are fully grok-ed: Collections, Entities, Root Resource, Errors.
+
+  * **Slides** - http://kalisjoshua.github.io/newSlides/?doc=rest-patterns
