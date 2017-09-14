@@ -1,4 +1,4 @@
-I <3 APIs. Especially hypermedia ones. I'm a software engineer at [Healthify](http://healthify.us), where I build stuff in Ruby and lead our API efforts. I work on open source software and API projects, participate in Code For Denver, and civic hack All The Things! 
+I <3 APIs. Especially hypermedia ones. I'm the Head of Integrations at [Healthify](http://healthify.us), where I build stuff in Ruby and lead our API efforts. I work on open source software and API projects, participate in Code For Denver, and civic hack All The Things! 
 
 ## Five-in-Five
 **Links, Widgets, and iFrames, oh my!**
