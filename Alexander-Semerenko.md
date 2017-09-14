@@ -5,7 +5,7 @@ He tried to code a few times (4 semesters of computer science + few online cours
 
 Alex will talk about idea of NLP app-builder.
 
-![pic](https://www.google.com/imgres?imgurl=https%3A%2F%2Fmedia.licdn.com%2Fmpr%2Fmpr%2Fshrinknp_200_200%2FAAEAAQAAAAAAAAZFAAAAJDU5MDRmN2VmLTUyZDktNDNjNC05Nzk1LTFkMDY4NTMyOTcwOA.jpg&imgrefurl=https%3A%2F%2Fcz.linkedin.com%2Fin%2Fsemerenko&docid=xNmDJGl4OA0XiM&tbnid=_6gBI0cGR47_AM%3A&vet=10ahUKEwiYr4_Qu6XWAhUH_IMKHcNBC7sQMwgmKAAwAA..i&w=199&h=199&client=safari&bih=736&biw=1440&q=alexander%20semerenko&ved=0ahUKEwiYr4_Qu6XWAhUH_IMKHcNBC7sQMwgmKAAwAA&iact=mrc&uact=8)
+![pic](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAZFAAAAJDU5MDRmN2VmLTUyZDktNDNjNC05Nzk1LTFkMDY4NTMyOTcwOA.jpg)
 
 [LinkedIn](https://www.linkedin.com/in/semerenko/)
  
