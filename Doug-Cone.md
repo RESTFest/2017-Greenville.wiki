@@ -9,5 +9,5 @@ Doug is a Senior Backend Developer at [Crowd Favorite](http://www.crowdfavorite.
 
 ## Proposed Talks
 
-### The State of REST in WordPress [FiveInFive](FiveInFive)
+### The State of REST in WordPress - Featured (20m) or 5in5
 Several years ago you may recall I presented a 5in5 on how WordPress was coming along with adding a REST api. I'll be showing how it's come along and a cool usage of it on my personal site.
