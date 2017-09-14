@@ -4,6 +4,10 @@ Dan is a software development manager. He has over 30 years of software developm
 * [Twitter](https://twitter.com/dan_abend)
 * [LinedIn](https://www.linkedin.com/in/danabend/)
 
+## Hack Day Project
+Transform Greenville Business Registration data from XSLX to JSON with a searchable front end.
+http://danabend.github.io
+
 ## Proposed Talks
 
 ### 
