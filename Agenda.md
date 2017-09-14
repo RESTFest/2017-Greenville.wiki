@@ -19,12 +19,12 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
-   * Discussion or Tools Demo #1
+   * [Subscribe to the API design programatically by Adam Kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
    * Discussion or Tools Demo #2
    * Discussion or Tools Demo #3
  * 10:30 - 10:45 : **Break**
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
-   * Discussion or Tools Demo #1
+   * [Clients <> API specifiction <> Servers lifecycle by Adam kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
    * Discussion or Tools Demo #2
    * Discussion or Tools Demo #3
  * 12:30 - 1:30 : **Lunch**
@@ -132,4 +132,3 @@ HackDay is a chance for all RESTFest participants to join together an collaborat
  * 1:30 - 4:00 : Hack Session
  * 4:00 - 5:00 : Stand-Ups, Demos
  * 5:00 - 10:00 : [[GET /Greenville Crawl | Get-Greenville]]
-
