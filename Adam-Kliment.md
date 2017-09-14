@@ -22,7 +22,7 @@ In the second part, I'd like to present a concept of testing API clients with a 
 
 ## Stack day discussion: Client <> API specifiction <> Server lifecycle
 
-Life is all rainbows and ponnies when the server code, generated API description and even the clients live in one repoository owned by one team and they are deployed to one single environment. But it gets pretty complex and complicated when you want to start designing your APIs first, they eventualluy depend on each other, you have multiple API server implementation and you deploy them to miltiple environments - ideally often. Not to mention all the people involved, already existing processes and legacy code and infrastructure.
+Life is all rainbows and ponnies when the server code, generated API description and even the clients live in one repoository owned by one team and they are deployed to one single environment. But it gets pretty complex and complicated when you want to start designing your APIs first, they eventualluy depend on each other and you deploy them to miltiple environments - ideally often and continuosly. Not to mention all the people involved, all the already existing processes and legacy code and infrastructure.
 
-I'd like to summarize all the moving parts in this puzzle, share my ideas, invoke a discussion and hear all the possible experience and opinions you have.
+I'd like to summarize all the moving parts in this puzzl are with you and invoke a discussion to hear all the possible experience and opinions you have.
 
