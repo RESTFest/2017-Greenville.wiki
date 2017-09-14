@@ -1,6 +1,6 @@
 ## Doug Cone
 
-Chad is a Senior Backend Developer at [Crowd Favorite](http://www.crowdfavorite.com/)
+Doug is a Senior Backend Developer at [Crowd Favorite](http://www.crowdfavorite.com/)
 
  * http://twitter.com/nullvariable
  * http://dougcone.com
