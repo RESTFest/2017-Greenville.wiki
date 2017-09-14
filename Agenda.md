@@ -52,8 +52,8 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * Discussion or Tools Demo #3
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
- ** Feature Talk #1
- ** Feature Talk #2
+   * Feature Talk #1
+   * Feature Talk #2
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
    * 5in5 Talk #1
@@ -64,6 +64,8 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * 5in5 Talk #6
    * 5in5 Talk #7
    * 5in5 Talk #8
+   * 5in5 Talk #9
+   * 5in5 Talk #10
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
                  [[Dinner Suggestions|Dinner-Suggestions]]
@@ -79,12 +81,46 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:00 : [[Feature Talks|Featured-Talk]]
+   * Feature Talk #1
+   * Feature Talk #2
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
+   * 5in5 Talk #1
+   * 5in5 Talk #2
+   * 5in5 Talk #3
+   * 5in5 Talk #4
+   * 5in5 Talk #5
+   * 5in5 Talk #6
+   * 5in5 Talk #7
+   * 5in5 Talk #8
+   * 5in5 Talk #9
+   * 5in5 Talk #10
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
+   * Feature Talk #1
+   * 5in5 Talk #1
+   * 5in5 Talk #2
+   * 5in5 Talk #3
+   * 5in5 Talk #4
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
+   * 5in5 Talk #1
+   * 5in5 Talk #2
+   * 5in5 Talk #3
+   * 5in5 Talk #4
+   * 5in5 Talk #5
+   * 5in5 Talk #6
+   * 5in5 Talk #7
+   * 5in5 Talk #8
+   * 5in5 Talk #9
+   * 5in5 Talk #10
  * 3:45 - 4:00 - **Break**
  * 4:00 - 5:00 : Final Talks and WrapUp
+   * 5in5 Talk #1
+   * 5in5 Talk #2
+   * 5in5 Talk #3
+   * 5in5 Talk #4
+   * 5in5 Talk #5
+   * 5in5 Talk #6
+   * 5in5 Talk #7
  * 6:00 - 9:00: **REST Fest After Party**
