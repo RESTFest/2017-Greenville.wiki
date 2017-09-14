@@ -47,23 +47,23 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * Discussion or Tools Demo #3
  * 10:30 - 10:45 : **Break**
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
- ** Discussion or Tools Demo #1
- ** Discussion or Tools Demo #2
- ** Discussion or Tools Demo #3
+   * Discussion or Tools Demo #1
+   * Discussion or Tools Demo #2
+   * Discussion or Tools Demo #3
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
  ** Feature Talk #1
  ** Feature Talk #2
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
- ** 5in5 Talk #1
- ** 5in5 Talk #2
- ** 5in5 Talk #3
- ** 5in5 Talk #4
- ** 5in5 Talk #5
- ** 5in5 Talk #6
- ** 5in5 Talk #7
- ** 5in5 Talk #8
+   * 5in5 Talk #1
+   * 5in5 Talk #2
+   * 5in5 Talk #3
+   * 5in5 Talk #4
+   * 5in5 Talk #5
+   * 5in5 Talk #6
+   * 5in5 Talk #7
+   * 5in5 Talk #8
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
                  [[Dinner Suggestions|Dinner-Suggestions]]
