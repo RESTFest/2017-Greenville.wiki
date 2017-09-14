@@ -42,9 +42,9 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
- ** Discussion or Tools Demo #1
- ** Discussion or Tools Demo #2
- ** Discussion or Tools Demo #3
+   * Discussion or Tools Demo #1
+   * Discussion or Tools Demo #2
+   * Discussion or Tools Demo #3
  * 10:30 - 10:45 : **Break**
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
  ** Discussion or Tools Demo #1
