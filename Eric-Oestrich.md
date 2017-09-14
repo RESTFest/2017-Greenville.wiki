@@ -3,7 +3,7 @@
 Rails/Elixir developer interested in writing APIs.
 
  * http://twitter.com/ericoestrich
- * http://oestrich.com
+ * http://oestrich.org
  * http://github.com/oestrich
 
 ### Links
