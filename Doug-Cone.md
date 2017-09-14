@@ -11,3 +11,6 @@ Doug is a Backend Developer at [Crowd Favorite](http://www.crowdfavorite.com/)
 
 ### The State of REST in WordPress - Featured (20m) or 5in5
 Several years ago you may recall I presented a 5in5 on how WordPress was coming along with adding a REST api. I'll be showing how it's come along and how I use it with VueJS on my personal site.
+
+### Postman Tips - 5in5
+Quick talk through some of the features and handy stuff built into Postman
