@@ -39,7 +39,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [["Stop burning your customers and users" by Michael Hibay | Michael Hibay]]
    * [[ Email aliasing (Throttle.com) by AJ Danelz | Andrew John Danelz ]]
    * [[ How Vimeo's API handles complex video privacy | Aaron Hedges ]]
-   * 5in5 Talk #6
+   * [[ Why to AVOID AWS API Gateway and Lambdas | Owen Rubel ]]
    * 5in5 Talk #7
    * 5in5 Talk #8
    * 5in5 Talk #9
