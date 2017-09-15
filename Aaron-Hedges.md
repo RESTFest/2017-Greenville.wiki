@@ -9,7 +9,7 @@ Aaron Hedges is the API Product manager for Vimeo. He focuses on the business, s
 
 ### Proposed Talks
 
-#### How API handles complex video privacy
+#### How Vimeo's API handles complex video privacy
  * **Type:** [[5in5|Five-In-Five]]
  * **Level**: Beginner
  * **Description**: Vimeo offers our Video creators a long list of privacy options. Those privacy options make API design an interesting challenge. In this 5 in 5 I will discuss a couple of tricks we use to make these privacy options easier to manage in an API.
