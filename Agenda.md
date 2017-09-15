@@ -39,7 +39,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * ["Try Ionic Framework In Your Next Mobile App" by John Bohannon](https://github.com/RESTFest/2017-Greenville/wiki/John-Bohannon#proposed-talk)
    * [["Stop burning your customers and users" by Michael Hibay | Michael Hibay]]
    * [[ Email aliasing (Throttle.com) | Andrew John Danelz ]]
-   * 5in5 Talk #6
+   * [[ How Vimeo's API handles complex video privacy | Aaron Hedges ]]
    * 5in5 Talk #7
    * 5in5 Talk #8
    * 5in5 Talk #9
