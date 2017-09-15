@@ -44,7 +44,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [[ Legacy Code & Testing by Ryan Maas | Ryan Maas ]]
    * [[ Working at a Small Company by Daniel Carton | Daniel Carton ]]
    * [[ Hello RESTFest - Robby Flair | Robby Flair ]]
-   * Alex Burch(sp?)
+   * Alex Berk
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
                  [[Dinner Suggestions|Dinner-Suggestions]]
