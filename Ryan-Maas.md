@@ -8,4 +8,4 @@ website: ryanhmaas.com
 
 LinkedIn : www.linkedin.com/in/ryan-maas-549a235a
 
-Docs: https://docs.google.com/presentation/d/1G3L7U2WTz-ISu4O71PPATMeOwyGsllzTiS_gIoclYQ0/edit?usp=sharing
+Slides: https://docs.google.com/presentation/d/1G3L7U2WTz-ISu4O71PPATMeOwyGsllzTiS_gIoclYQ0/edit?usp=sharing
