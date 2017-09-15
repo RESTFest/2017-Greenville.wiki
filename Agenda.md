@@ -41,7 +41,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [[ How Vimeo's API handles complex video privacy | Aaron Hedges ]]
    * [[ Why to AVOID AWS API Gateway and Lambdas | Owen Rubel ]]
    * [[ REST is Easy! by Joshua T Kalis | Joshua T Kalis ]]
-   * 5in5 Talk #8
+   * [[ Legacy Code & Testing | Ryan Maas ]]
    * 5in5 Talk #9
    * 5in5 Talk #10
  * 4:30 - 5:00 - Daily WrapUp
