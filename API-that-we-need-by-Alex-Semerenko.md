@@ -1,0 +1,1 @@
+I want to share few ideas about API flexibility, computer technology and the future of humanity as ignition for free discussions later.
