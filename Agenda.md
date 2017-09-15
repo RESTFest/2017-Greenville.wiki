@@ -85,7 +85,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 Talk #1
    * 5in5 Talk #2
    * 5in5 Talk #3
-   * 5in5 Talk #4
+   * 5in5 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
    * 5in5 Talk #5
    * 5in5 Talk #6
    * 5in5 Talk #7
