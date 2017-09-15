@@ -39,11 +39,11 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [["Stop burning your customers and users" by Michael Hibay | Michael Hibay]]
    * [[ Email aliasing (Throttle.com) | Andrew John Danelz ]]
    * [[ How Vimeo's API handles complex video privacy | Aaron Hedges ]]
+   * 5in5 Talk #6
    * 5in5 Talk #7
    * 5in5 Talk #8
    * 5in5 Talk #9
    * 5in5 Talk #10
-   * 5in5 Talk #11
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
                  [[Dinner Suggestions|Dinner-Suggestions]]
