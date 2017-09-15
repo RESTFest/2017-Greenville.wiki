@@ -10,6 +10,6 @@ Scott Smith is a Senior Web Developer at NPR. He is the lead developer for NPR's
 
 ## Proposed Talks
 ### Getting Hypermedia Buy-in From Your Fellow Developers [FiveInFive](FiveInFive)
-Why other developers in your shop might push back on hypermedia and a few quick strategies that might help turn the tide. Inspired by my experience at NPR.
+Why other developers in your shop might push back on hypermedia and a few quick strategies that might help turn the tide. 
 
 Slides TBD
