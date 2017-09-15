@@ -22,5 +22,12 @@ In September 2017, Roy Fielding and his colleagues from University of California
  * [Fielding's paper](http://mamund.site44.com/restfest/2017-09-reflections-on-rest-46310.pdf)
  * [Fielding's slides](http://mamund.site44.com/restfest/201709_Fielding_REST.pdf)
 
+### An Introduction to Application-Level Profile Semantics (ALPS)
+This is a short straightforward into into ALPS and attempts to answer the questions: _"What is ALPS? and why would someone want to use it?"_ 
+
+ * [[ InfoQ Article on ALPS by Mark Foster | https://www.infoq.com/articles/programming-semantic-profiles]]
+ * [[ ALPS Proposed Spec | https://tools.ietf.org/html/draft-amundsen-richardson-foster-alps-02]]
+ * Slides (TBD)
+
 ### Three Types of Microservice Components [Five-In-Five](Five-In-Five)
-Talks about three different 'types' of microservices (Stateless, Persistence, and Aggregation) and why you need to design and implement each of them differently. Also reviews typical challenges of implementing components on a network including references to Michael Nygaard's _Fail-Fast_, _Circuit-Breaker_ and others patterns.
+Talks about three different 'types' of microservices (Stateless, Persistence, and Aggregation) and why you need to design and implement each of them differently. Also reviews typical challenges of implementing components on a network including references to Michael Nyaard's _Fail-Fast_, _Circuit-Breaker_ and others patterns.
