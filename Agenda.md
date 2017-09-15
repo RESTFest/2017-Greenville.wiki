@@ -28,7 +28,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [IOT API Management Framework Demo by Owen Rubel](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel#iot-api-management-framework-demo---stackday)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:30 : [[Feature Talks|Featured-Talk]]
-   * Feature Talk #1
+   * [Resource Modeling for Robust APIs by Shawn Schantz](https://github.com/RESTFest/2017-Greenville/wiki/Shawn-Schantz#feature-talk-resource-modeling-for-robust-rest-apis)
    * Feature Talk #2
    * Feature Talk #3
  * 2:30 - 3:00 : **Break**
