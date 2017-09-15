@@ -2,5 +2,7 @@ Alex is a software developer at Website Pipeline in Greenville, SC. He spends mo
 
 ### Contact
 LinkedIn: https://www.linkedin.com/in/alexanderberk/
+
 GitHub: https://github.com/acberk
+
 Email: berkalexanderc@gmail.com
