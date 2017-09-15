@@ -8,5 +8,5 @@ Joshua is an Associate Software Engineer who's passionate about infrastructure a
 * [Github](https://github.com/joshua-hull)
 * [Website](https://joshua-hull.github.io)
 
-### 5-in-5 Talk: So I'm Done With My Code. Now What?
+### 5-in-5 Talk: So My Code Is Done. Now What?
 So your HackDay project has matured and you're ready to share it with the world. What's next? We'll talk about some of the emerging technologies in the infrastructure world.
