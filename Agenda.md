@@ -71,7 +71,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 [Kanban in Software Development](https://github.com/RESTFest/2017-Greenville/wiki/Dan-Abend#proposed-talks) by Dan Abend
    * 5in5 [Four reasons for forms for APIs (or maybe three or five)](https://github.com/RESTFest/2017-Greenville/wiki/Randall-Randall#proposed-talks) by Randall Randall
    * 5in5 [Dev tools you might not know about](https://docs.google.com/presentation/d/1XqUl5sHib28bR036FBkXSWlxDDsQkltpJ-GZWtxakd4/edit?usp=sharing) by Mitchell Mahoney
-   * 5in5 Talk #9
+   * 5in5 [RESTful JSON](http://restfuljson.org)
    * 5in5 Talk #10
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
