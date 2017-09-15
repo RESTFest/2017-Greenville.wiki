@@ -75,7 +75,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 Talk #10
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
-   * Feature Talk #1
+   * [["Lets talk more human to our APIs" by Michael Hibay | Michael Hibay]]
    * 5in5 Talk #1
    * 5in5 Talk #2
    * 5in5 Talk #3
