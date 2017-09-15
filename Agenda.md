@@ -36,7 +36,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [[Joshua Hull - So My Code Is Done. Now What?|Josh-Hull]]
    * ["Let's Fix HAL!" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#lets-fix-hal)
    * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
-   * 5in5 Talk #4
+   * ["Try Ionic Framework In Your Next Mobile App" by John Bohannon](https://github.com/RESTFest/2017-Greenville/wiki/John-Bohannon#proposed-talk)
    * 5in5 Talk #5
    * 5in5 Talk #6
    * 5in5 Talk #7
