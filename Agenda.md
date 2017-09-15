@@ -38,7 +38,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * ["Try Ionic Framework In Your Next Mobile App" by John Bohannon](https://github.com/RESTFest/2017-Greenville/wiki/John-Bohannon#proposed-talk)
    * [["Stop burning your customers and users" by Michael Hibay | Michael Hibay]]
    * [[ Email aliasing (Throttlehq.com) by AJ Danelz | Andrew John Danelz ]]
-   * [[ How Vimeo's API handles complex video privacy | Aaron Hedges ]]
+   * [[ How Vimeo's API handles complex video privacy by Aaron Hedges| Aaron Hedges ]]
    * [[ Why to AVOID AWS API Gateway and Lambdas | Owen Rubel ]]
    * [[ REST is Easy! by Joshua T Kalis | Joshua T Kalis ]]
    * [[ Legacy Code & Testing | Ryan Maas ]]
