@@ -34,7 +34,6 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * ["API that we need" by Alexander Semerenko](https://github.com/RESTFest/2017-Greenville/wiki/API-that-we-need-by-Alex-Semerenko)
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
-   * [[Joshua Hull - So My Code Is Done. Now What?|Josh-Hull]]
    * ["Let's Fix HAL!" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#lets-fix-hal)
    * ["Try Ionic Framework In Your Next Mobile App" by John Bohannon](https://github.com/RESTFest/2017-Greenville/wiki/John-Bohannon#proposed-talk)
    * [["Stop burning your customers and users" by Michael Hibay | Michael Hibay]]
@@ -44,6 +43,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * 5in5 Talk #8
    * 5in5 Talk #9
    * 5in5 Talk #10
+   * 5in5 Talk #11
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
                  [[Dinner Suggestions|Dinner-Suggestions]]
