@@ -4,6 +4,6 @@ I'm Ryan and I'm a software developer at Website Pipeline. My day-to-day respons
 
 email: ryan.h.maas@gmail.com
 
-[website](ryanhmaas.com)
+website: ryanhmaas.com
 
-[LinkedIn](www.linkedin.com/in/ ryan-maas-549a235a)
+LinkedIn : www.linkedin.com/in/ryan-maas-549a235a
