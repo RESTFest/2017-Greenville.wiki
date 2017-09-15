@@ -37,7 +37,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * ["Let's Fix HAL!" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#lets-fix-hal)
    * ["Try Ionic Framework In Your Next Mobile App" by John Bohannon](https://github.com/RESTFest/2017-Greenville/wiki/John-Bohannon#proposed-talk)
    * [["Stop burning your customers and users" by Michael Hibay | Michael Hibay]]
-   * [[ Email aliasing (Throttle.com) | Andrew John Danelz ]]
+   * [[ Email aliasing (Throttle.com) by AJ Danelz | Andrew John Danelz ]]
    * [[ How Vimeo's API handles complex video privacy | Aaron Hedges ]]
    * 5in5 Talk #6
    * 5in5 Talk #7
