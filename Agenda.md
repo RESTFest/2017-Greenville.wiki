@@ -40,7 +40,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [[ Email aliasing (Throttle.com) by AJ Danelz | Andrew John Danelz ]]
    * [[ How Vimeo's API handles complex video privacy | Aaron Hedges ]]
    * [[ Why to AVOID AWS API Gateway and Lambdas | Owen Rubel ]]
-   * [[ REST Patterns by Joshua T Kalis | Joshua T Kalis ]]
+   * [[ REST is Easy! by Joshua T Kalis | Joshua T Kalis ]]
    * 5in5 Talk #8
    * 5in5 Talk #9
    * 5in5 Talk #10
