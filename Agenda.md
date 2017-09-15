@@ -42,7 +42,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [[ Why to AVOID AWS API Gateway and Lambdas | Owen Rubel ]]
    * [[ REST is Easy! by Joshua T Kalis | Joshua T Kalis ]]
    * [[ Legacy Code & Testing by Ryan Maas | Ryan Maas ]]
-   * 5in5 Talk #9
+   * [[ Working at a Small Company by Daniel Carton | Daniel Carton ]]
    * 5in5 Talk #10
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
