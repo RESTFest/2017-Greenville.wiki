@@ -20,12 +20,12 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
    * [Subscribe to the API design programatically by Adam Kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
-   * Discussion or Tools Demo #2
-   * Discussion or Tools Demo #3
+   * [CQRS + Rest by Matt Bishop](https://github.com/RESTFest/2017-Greenville/wiki/Matt-Bishop#cqrs--rest--)
+   * [Un-dux your Front-end by Nate Abele](https://github.com/RESTFest/2017-Greenville/wiki/Nate-Abele)
  * 10:30 - 10:45 : **Break**
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
-   * [Client <> API specifiction <> Server lifecycle by Adam kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
-   * Discussion or Tools Demo #2
+   * [LuxUI by Joshua Kalis](https://github.com/RESTFest/2017-Greenville/wiki/Joshua-T-Kalis#luxui-possible-feature-talk)
+   * [IOT API Management Framework Demo by Owen Rubel](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel#iot-api-management-framework-demo---stackday)
    * Discussion or Tools Demo #3
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
@@ -58,7 +58,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:00 : [[Feature Talks|Featured-Talk]]
-   * Feature Talk #1
+   * [Client <> API specifiction <> Server lifecycle by Adam kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
    * Feature Talk #2
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
