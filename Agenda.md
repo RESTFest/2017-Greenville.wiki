@@ -23,14 +23,14 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [CQRS + Rest by Matt Bishop](https://github.com/RESTFest/2017-Greenville/wiki/Matt-Bishop#cqrs--rest--)
    * [Un-dux your Front-end by Nate Abele](https://github.com/RESTFest/2017-Greenville/wiki/Nate-Abele)
  * 10:30 - 10:45 : **Break**
- * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
+ * 10:45 - 12:00 : [[StackDay Talks|Stack-Day-Talk]]
    * [LuxUI by Joshua Kalis](https://github.com/RESTFest/2017-Greenville/wiki/Joshua-T-Kalis#luxui-possible-feature-talk)
    * [IOT API Management Framework Demo by Owen Rubel](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel#iot-api-management-framework-demo---stackday)
-   * Discussion or Tools Demo #3
- * 12:30 - 1:30 : **Lunch**
- * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
+ * 12:00 - 1:00 : **Lunch**
+ * 1:00 - 2:30 : [[Feature Talks|Featured-Talk]]
    * Feature Talk #1
    * Feature Talk #2
+   * Feature Talk #3
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [[Joshua Hull - So My Code Is Done. Now What?|Josh-Hull]]
