@@ -2,6 +2,8 @@ I'm Ryan and I'm a software developer at Website Pipeline. My day-to-day respons
 
 ### Contact
 
+Twitter (sometimes NSFW language...sports) : https://twitter.com/Baws_Maas
+
 email: ryan.h.maas@gmail.com
 
 website: ryanhmaas.com
