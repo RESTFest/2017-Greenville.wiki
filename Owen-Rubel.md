@@ -31,6 +31,9 @@ I'll be demo'ing a FULL FEATURED Java API Management framework on an out of the 
 * TinkerBoard
 
 Come check out what can be done on the tiniest architectures.
+* Slides - [https://www.slideshare.net/bobdobbes/beapi-api-framework](https://www.slideshare.net/bobdobbes/beapi-api-framework)
+* Code - [https://github.com/orubel/Beapi-API-Framework](https://github.com/orubel/Beapi-API-Framework)
+
 
 ### Why to AVOID AWS API Gateway and Lambdas - [FiveInFive](FiveInFive)
 At the beginning of their launch, I was brought in to consult with the API manager for the AWS API Gateway team and talk to them about their NEW tools. They wanted to ask me my opinion and analysis. 
