@@ -43,7 +43,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * [[ REST is Easy! by Joshua T Kalis | Joshua T Kalis ]]
    * [[ Legacy Code & Testing by Ryan Maas | Ryan Maas ]]
    * [[ Working at a Small Company by Daniel Carton | Daniel Carton ]]
-   * 5in5 Talk #10
+   * [[ Hello RESTFest - Robby Flair | Robby Flair ]]
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
                  [[Dinner Suggestions|Dinner-Suggestions]]
