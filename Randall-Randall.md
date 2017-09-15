@@ -11,4 +11,7 @@ Randall Randall is Director of Engineering for ReferWell, a specialist-referral 
 
 ### Proposed Talks
 
-TBD
+#### Four reasons for forms for APIs (or maybe three or five)
+ * **Type:** [[5in5|Five-In-Five]]
+ * **Level**: Beginner
+ * **Description**: When designing an API, using forms instead of JSON helps keep your API on track to the benefits of hypermedia: lower costs and friction for docs, testing, and changes.
