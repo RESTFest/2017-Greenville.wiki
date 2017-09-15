@@ -26,7 +26,7 @@ In September 2017, Roy Fielding and his colleagues from University of California
 This is a short straightforward into into ALPS and attempts to answer the questions: _"What is ALPS? and why would someone want to use it?"_ 
 
  * [[ InfoQ Article on ALPS by Mark Foster | https://www.infoq.com/articles/programming-semantic-profiles]]
- * [[ ALPS Proposed Spec | https://tools.ietf.org/html/draft-amundsen-richardson-foster-alps-02]]
+ * [[ ALPS Draft Spec | https://tools.ietf.org/html/draft-amundsen-richardson-foster-alps-02]]
  * Slides (TBD)
 
 ### Three Types of Microservice Components [Five-In-Five](Five-In-Five)
