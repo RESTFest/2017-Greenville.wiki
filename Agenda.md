@@ -62,7 +62,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * Feature Talk #2
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-   * 5in5 Talk [Microservices Journey](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
+   * 5in5 Talk [Microservices Journey by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
    * 5in5 Talk #2
    * 5in5 Talk #3
    * 5in5 Talk #4
