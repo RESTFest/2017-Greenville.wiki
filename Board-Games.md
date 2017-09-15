@@ -10,3 +10,4 @@ If you'll be bringing a game, list it hear to help others plan/prepare:
  * Before I Kill You, Mr. Bond - Paul Kuykendall
  * Nuclear War! - Paul Kuykendall
  * O.G.R.E. - Paul Kuykendall
+ * Is it a Bear? - Joshua T Kalis
