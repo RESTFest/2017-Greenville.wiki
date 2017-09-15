@@ -29,7 +29,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:30 : [[Feature Talks|Featured-Talk]]
    * [Resource Modeling for Robust APIs by Shawn Schantz](https://github.com/RESTFest/2017-Greenville/wiki/Shawn-Schantz#feature-talk-resource-modeling-for-robust-rest-apis)
-   * Feature Talk #2
+   * ["REST Community Service" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#rest-community-service)
    * Feature Talk #3
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
