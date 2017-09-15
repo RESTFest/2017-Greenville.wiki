@@ -26,7 +26,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
  * 10:45 - 12:00 : [[StackDay Talks|Stack-Day-Talk]]
    * [IOT API Management Framework Demo by Owen Rubel](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel#iot-api-management-framework-demo---stackday)
    * [Un-dux your Front-end by Nate Abele](https://github.com/RESTFest/2017-Greenville/wiki/Nate-Abele)
-   * [The State of REST in WordPress by Doug Cone](https://github.com/RESTFest/2017-Greenville/wiki/Doug-Cone#the-state-of-rest-in-wordpress---featured-20m-or-5in5)
+   * [RESTful WordPress in 2017 by Doug Cone](https://github.com/RESTFest/2017-Greenville/wiki/Doug-Cone#restful-in-wordpress-in-2017---featured-20m-or-5in5)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:30 : [[Feature Talks|Featured-Talk]]
    * [Resource Modeling for Robust APIs by Shawn Schantz](https://github.com/RESTFest/2017-Greenville/wiki/Shawn-Schantz#feature-talk-resource-modeling-for-robust-rest-apis)
