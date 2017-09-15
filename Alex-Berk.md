@@ -6,3 +6,6 @@ LinkedIn: https://www.linkedin.com/in/alexanderberk/
 GitHub: https://github.com/acberk
 
 Email: berkalexanderc@gmail.com
+
+### Cool Stuff
+* I love vuejs and golang - AJ Danelz
