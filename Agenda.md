@@ -38,7 +38,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
    * ["Let's Fix HAL!" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#lets-fix-hal)
    * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
    * ["Try Ionic Framework In Your Next Mobile App" by John Bohannon](https://github.com/RESTFest/2017-Greenville/wiki/John-Bohannon#proposed-talk)
-   * [[Stop burning your customers and users | Michael Hibay]]
+   * [["Stop burning your customers and users" by Michael Hibay | Michael Hibay]]
    * [[ Email aliasing (Throttle.com) | AJ Danelz ]] 5in5 Talk #6
    * 5in5 Talk #7
    * 5in5 Talk #8
