@@ -30,7 +30,7 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
  * 1:00 - 2:30 : [[Feature Talks|Featured-Talk]]
    * [Resource Modeling for Robust APIs by Shawn Schantz](https://github.com/RESTFest/2017-Greenville/wiki/Shawn-Schantz#feature-talk-resource-modeling-for-robust-rest-apis)
    * ["REST Community Service" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#rest-community-service)
-   * Feature Talk #3
+   * API we need by Alexander Semerenko
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [[Joshua Hull - So My Code Is Done. Now What?|Josh-Hull]]
