@@ -1,4 +1,4 @@
-Creating innovative coding education opportunities and thriving tech communities in South Carolina
+I passionate about creating innovative coding education opportunities and thriving tech communities in South Carolina
 
 ***
 
