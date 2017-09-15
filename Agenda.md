@@ -21,11 +21,11 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
  * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
    * [Subscribe to the API design programatically by Adam Kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
    * [CQRS + Rest by Matt Bishop](https://github.com/RESTFest/2017-Greenville/wiki/Matt-Bishop#cqrs--rest--)
-   * [Un-dux your Front-end by Nate Abele](https://github.com/RESTFest/2017-Greenville/wiki/Nate-Abele)
+   * [LuxUI by Joshua Kalis](https://github.com/RESTFest/2017-Greenville/wiki/Joshua-T-Kalis#luxui-possible-feature-talk)
  * 10:30 - 10:45 : **Break**
  * 10:45 - 12:00 : [[StackDay Talks|Stack-Day-Talk]]
-   * [LuxUI by Joshua Kalis](https://github.com/RESTFest/2017-Greenville/wiki/Joshua-T-Kalis#luxui-possible-feature-talk)
    * [IOT API Management Framework Demo by Owen Rubel](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel#iot-api-management-framework-demo---stackday)
+   * [Un-dux your Front-end by Nate Abele](https://github.com/RESTFest/2017-Greenville/wiki/Nate-Abele)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:30 : [[Feature Talks|Featured-Talk]]
    * [Resource Modeling for Robust APIs by Shawn Schantz](https://github.com/RESTFest/2017-Greenville/wiki/Shawn-Schantz#feature-talk-resource-modeling-for-robust-rest-apis)
