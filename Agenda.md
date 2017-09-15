@@ -64,7 +64,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
    * 5in5 Talk [Microservices Journey by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
    * 5in5 Talk [A CRUD Design Tool](https://github.com/RESTFest/2017-Greenville/wiki/Ronnie-Mitra#a-crud-api-design-tool-fiveinfive) Ronnie Mitra
-   * 5in5 Talk #3
+   * 5in5 Talk Getting Hypermedia Buy-in From Your Fellow Developers by Scott Smith
    * 5in5 Talk #4
    * 5in5 Talk #5
    * 5in5 Talk #6
