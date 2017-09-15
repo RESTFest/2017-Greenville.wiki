@@ -82,7 +82,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 Talk #4
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-   * 5in5 Talk #1
+   * 5in5 _Something Something Networks Something_ by [[Nate Abele|Nate-Abele]]
    * 5in5 Talk #2
    * 5in5 Talk #3
    * 5in5 Talk #4 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
