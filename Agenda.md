@@ -68,7 +68,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 Talk Getting Hypermedia Buy-in From Your Fellow Developers by Scott Smith
    * 5in5 Talk #4 ["My friend the Postman by Doug Cone"](https://github.com/RESTFest/2017-Greenville/wiki/Doug-Cone#postman-tips---5in5)
    * 5in5 [Beacons](https://github.com/RESTFest/2017-Greenville/wiki/Natalie-Polk#proposed-talks) by Natalie Polk
-   * 5in5 Talk #6
+   * 5in5 [Kanban in Software Development](https://github.com/RESTFest/2017-Greenville/wiki/Dan-Abend#proposed-talks) by Dan Abend
    * 5in5 Talk #7
    * 5in5 Talk #8
    * 5in5 Talk #9
