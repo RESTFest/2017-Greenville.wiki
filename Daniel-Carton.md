@@ -2,4 +2,5 @@ I'm Daniel - I work here in Greenville and love the city. very comfortable with 
 
 
 [LinkedIn](https://www.linkedin.com/in/cartond/)
+
 [https://daniel-carton.com](https://daniel-carton.com) a little out of date but..
