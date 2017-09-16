@@ -11,6 +11,12 @@ Randall Randall is Director of Engineering for [ReferWell](https://www.referwell
 
 ### Proposed Talks
 
+#### Microservice tips
+ * **Type:** [[5in5|Five-In-Five]]
+ * **Level**: Beginner
+ * **Description**: Breaking up your monolith into a cloud of service can have a lot of benefits, but there are lots of things to watch out for...
+
+
 #### Four reasons for forms for APIs (or maybe three or five)
  * **Type:** [[5in5|Five-In-Five]]
  * **Level**: Beginner
