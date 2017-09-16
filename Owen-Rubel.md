@@ -23,7 +23,8 @@ The New API Pattern solves this by abstracting the communication layer from the 
 
 We will demo how you can do this, how it reduces code and improves speed and scale as well as solving above issues.
 * **Slides -** [https://www.slideshare.net/bobdobbes/apiworld2-redux](https://www.slideshare.net/bobdobbes/apiworld2-redux)
-* **Code -** [https://github.com/orubel/beapi_backend](https://github.com/orubel/beapi_backend)
+* **Plugin -** [https://github.com/orubel/Beapi-API-Framework](https://github.com/orubel/Beapi-API-Framework)
+* **Implementation -** [https://github.com/orubel/beapi_backend](https://github.com/orubel/beapi_backend)
 
 ### IOT API Management Framework Demo - [StackDay](StackDay)
 What if every IOT device could be an API Management server with CORS, Token management, Role management, JSON/XML parsing, etc. Well it's here!
@@ -35,7 +36,8 @@ I'll be demo'ing a FULL FEATURED Java API Management framework on an out of the 
 
 Come check out what can be done on the tiniest architectures.
 * **Slides -** [https://www.slideshare.net/bobdobbes/beapi-api-framework](https://www.slideshare.net/bobdobbes/beapi-api-framework)
-* **Code -** [https://github.com/orubel/Beapi-API-Framework](https://github.com/orubel/Beapi-API-Framework)
+* **Plugin -** [https://github.com/orubel/Beapi-API-Framework](https://github.com/orubel/Beapi-API-Framework)
+* **Implementation -** [https://github.com/orubel/beapi_backend](https://github.com/orubel/beapi_backend)
 
 
 ### Why to AVOID AWS API Gateway and Lambdas - [FiveInFive](FiveInFive)
