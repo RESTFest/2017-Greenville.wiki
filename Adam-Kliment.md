@@ -25,3 +25,9 @@ In the second part, I'd like to present a concept of testing API clients with a 
 Life is all rainbows and ponnies when the server code, generated API description and even the clients live in one repoository owned by one team and they are deployed to one single environment. But it gets pretty complex and complicated when you want to start designing your APIs first, they eventualluy depend on each other and you deploy them to miltiple environments - ideally often and continuosly. Not to mention all the people involved, all the already existing processes and legacy code and infrastructure.
 
 I'd like to try summarize all the moving parts in this puzzle and invoke a discussion to hear all the possible experience and opinions you have.
+
+## 5in5 [RETFul JSON](http://restfuljson.org)
+Addink links to your JSONs the pragmatical way.
+
+## 5in5 [API Constitutions](http://github.com/apiaryio/constitutions)
+How to write a sustainable API Style Guidet collaboratively
