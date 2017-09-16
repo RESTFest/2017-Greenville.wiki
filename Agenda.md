@@ -64,7 +64,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * [The New API Pattern](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel)
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-   * 5in5 Talk [Microservices Journey by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
+   * 5in5 [Microservices Journey by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
    * 5in5 Talk [A CRUD Design Tool](https://github.com/RESTFest/2017-Greenville/wiki/Ronnie-Mitra#a-crud-api-design-tool-fiveinfive) Ronnie Mitra
    * 5in5 Talk [Handling Developer Objections To Hypermedia](Scott-Smith) by Scott Smith
    * 5in5 Talk #4 ["My friend the Postman by Doug Cone"](https://github.com/RESTFest/2017-Greenville/wiki/Doug-Cone#postman-tips---5in5)
@@ -77,7 +77,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [["Lets talk more human to our APIs" by Michael Hibay | Michael Hibay]]
-   * 5in5 Talk #1
+   * 5in5 [APIOPs Atlanta by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
    * 5in5 Talk #2
    * 5in5 Talk #3
    * 5in5 Talk #4
