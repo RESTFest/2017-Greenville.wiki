@@ -18,6 +18,7 @@ Talks about three different 'types' of microservices (Stateless, Persistence, an
  * [[Microservice Architecture | http://g.mamund.com/msabook]] (Free eBook edition)
  * [[Slides | http://mamund.site44.com/restfest/2017-09-restfest-three-ms-components.pdf]]
 
+<!--
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
 
@@ -35,4 +36,4 @@ This is a short straightforward into into ALPS and attempts to answer the questi
  * [[ InfoQ Article on ALPS by Mark Foster | https://www.infoq.com/articles/programming-semantic-profiles]]
  * [[ ALPS Draft Spec | https://tools.ietf.org/html/draft-amundsen-richardson-foster-alps-02]]
  * Slides (TBD)
-
+-->
