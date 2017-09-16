@@ -1,1 +1,1 @@
-# [Ryan McAwesome!](https://twitter.com/rhynodesigns)
+[Ryan McAwesome!](https://twitter.com/rhynodesigns)
