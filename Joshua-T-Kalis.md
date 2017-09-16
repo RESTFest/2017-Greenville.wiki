@@ -18,3 +18,12 @@ LuxUI is a web UI rendering framework. LuxUI translates API resources into fully
 There are some fairly obvious and common patterns in REST that those coming from SOAP seem to not embrace readily enough. REST to me is actually fairly simple from a modeling standpoint once these patterns are fully grok-ed: Collections, Entities, Root Resource, Errors.
 
   * **Slides** - http://kalisjoshua.github.io/newSlides/?doc=rest-patterns
+
+## Is It A Bear?
+
+A simple group activity where one person - playing the part of "the judge" - picks a thing in their mind and the group attempts to guess that thing by asking binary questions.
+
+There are only two rules:
+
+  1. The first question is always, "Is it a bear?"
+  2. Questions must be binary; the answer to questions should always be yes or no.
