@@ -48,10 +48,11 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
    * [["Three Types of Microservice Components" -- Mike Amundsen | Mike-Amundsen]]
    * "Open Referral: An API for Human Services" by Shelby Switzer
-   * [API Constitutions](https://github.com/apiaryio/constitutions) by Adam Kliment
+   * 5in5 slot
    * [["Is It A Bear?" with Josh | Joshua T Kalis]]
  * 3:45 - 4:00 - **Break**
  * 4:00 - 5:00 : Final Talks and WrapUp
+   * 5in5 [API Constitutions](https://github.com/apiaryio/constitutions) by Adam Kliment
    * Additional 5in5 Talks and Discussions/Panels
  * 6:30 - 9:00: **REST Fest After Party**
 
