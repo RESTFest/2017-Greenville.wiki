@@ -79,7 +79,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * [["Lets talk more human to our APIs" by Michael Hibay | Michael Hibay]]
    * 5in5 [APIOPs Atlanta by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
    * 5in5 [Hypermedia APIs: Why Bother by Paul Kuykendall](https://goo.gl/92d5NW)
-   * 5in5 AWS Lambda Speed-of-Light Testing
+   * 5in5 AWS Lambda Speed-of-Light Testing by [Matt Bishop]
    * 5in5 Talk #4
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
