@@ -8,8 +8,9 @@ Rails/Elixir developer interested in writing APIs.
 
 ### Links
 
-* [nagare](https://github.com/oestrich/nagare)
 * [ex_venture](https://github.com/oestrich/ex_venture)
+* [Elixir](https://elixir-lang.org/)
+* [Phoenix Framework](http://phoenixframework.org/)
 
 ### Proposed Talks
 
