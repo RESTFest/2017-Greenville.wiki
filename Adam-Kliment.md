@@ -30,4 +30,4 @@ I'd like to try summarize all the moving parts in this puzzle and invoke a discu
 Addink links to your JSONs the pragmatical way.
 
 ## 5in5 [API Constitutions](http://github.com/apiaryio/constitutions)
-How to write a sustainable API Style Guidet collaboratively
+How to write a sustainable API Style Guide collaboratively
