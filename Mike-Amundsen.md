@@ -16,9 +16,13 @@ Talks about three different 'types' of microservices (Stateless, Persistence, an
 
  * [[Release It! | https://pragprog.com/book/mnee2/release-it-second-edition]]
  * [[Microservice Architecture | http://g.mamund.com/msabook]] (Free eBook edition)
- * SLIDES TBD 
-<!-- [[Slides | http://mamund.site44.com/restfest/2017-09-restfest-three-ms-components.pdf]] -->
+ * [[Slides | http://mamund.site44.com/restfest/2017-09-restfest-three-ms-components.pdf]]
 
+#### Some ideas mentioned in the Q&A:
+ * Make these patterns into playing cards
+ * Would be cool to have a developer UI that prompted for these patterns, suggested solutions
+ * "Is retry covered in the Nygaard book?" (not sure)
+ * _Add your Q here!_
 <!--
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
