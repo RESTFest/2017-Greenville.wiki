@@ -52,7 +52,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * [["Is It A Bear?" with Josh | Joshua T Kalis]]
  * 3:45 - 4:00 - **Break**
  * 4:00 - 5:00 : Final Talks and WrapUp
-   * 5in5 Talks and Discussions/Panels
+   * Additional 5in5 Talks and Discussions/Panels
  * 6:30 - 9:00: **REST Fest After Party**
 
 ## Past Days
