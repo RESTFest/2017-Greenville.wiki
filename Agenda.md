@@ -44,8 +44,8 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 _Something Something Networks Something_ by [[Nate Abele|Nate-Abele]]
    * 5in5 [Innovating coding education in Greenville by Pamela Wood Browne](https://github.com/RESTFest/2017-Greenville/wiki/Pamela-Wood-Browne)
    * 5in5 [OTP Hot Upgrade by Eric Oestrich](https://github.com/RESTFest/2017-Greenville/wiki/Eric-Oestrich)
-   * 5in5 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
    * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
+   * 5in5 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
    * [["Three Types of Microservice Components" -- Mike Amundsen | Mike-Amundsen]]
    * ["Open Referral: An API for Human Services" by Shelby Switzer](https://github.com/RESTFest/2017-Greenville/wiki/Shelby-Switzer)
    * 5in5 slot
