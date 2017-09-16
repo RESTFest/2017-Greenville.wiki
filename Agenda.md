@@ -9,49 +9,6 @@
  * If you want to add a Discussion, talk to Shelby/Mike/Benjamin and we'll slot you in
  * We'll add the Feature talks to the sked late on the Thursday. If you don't see your name, see Shelby/Mike/Benjamin and we'll fix it.
 
-### Friday, [[StackDay|StackDay]] & [[Keynote|Keynote]]
-
-StackDay is a chance for all of us to show off cool tools and libraries we use when working on the Web. If you'be built some tools, show them off! If you really enjoy working with some platform, libraries, or other tools we'd love to learn more about them and how you use them.
-
-Friday night is also when we host the [[Keynote]]. This year's talk is "Time to Redecentralise the Web" by [[Irina Bolychevsky|https://twitter.com/shevski]].
-
-Finally, Friday night is [[GameNight]]. Bring your family-friendly board games and card games for a night of fun.
-
- * 8:30 - 9:00 : Welcome, Breakfast
- * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
-   * [Subscribe to the API design programatically by Adam Kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
-   * [CQRS + Rest by Matt Bishop](https://github.com/RESTFest/2017-Greenville/wiki/Matt-Bishop#cqrs--rest--)
-   * [LuxUI by Joshua Kalis](https://github.com/RESTFest/2017-Greenville/wiki/Joshua-T-Kalis#luxui-possible-feature-talk)
- * 10:30 - 10:45 : **Break**
- * 10:45 - 12:00 : [[StackDay Talks|Stack-Day-Talk]]
-   * [IOT API Management Framework Demo by Owen Rubel](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel#iot-api-management-framework-demo---stackday)
-   * [Un-dux your Front-end by Nate Abele](https://github.com/RESTFest/2017-Greenville/wiki/Nate-Abele)
-   * [RESTful WordPress in 2017 by Doug Cone](https://github.com/RESTFest/2017-Greenville/wiki/Doug-Cone#restful-in-wordpress-in-2017---featured-20m-or-5in5)
- * 12:00 - 1:00 : **Lunch**
- * 1:00 - 2:30 : [[Feature Talks|Featured-Talk]]
-   * [Resource Modeling for Robust APIs by Shawn Schantz](https://github.com/RESTFest/2017-Greenville/wiki/Shawn-Schantz#feature-talk-resource-modeling-for-robust-rest-apis)
-   * ["REST Community Service" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#rest-community-service)
-   * ["API that we need" by Alexander Semerenko](https://github.com/RESTFest/2017-Greenville/wiki/API-that-we-need-by-Alex-Semerenko)
- * 2:30 - 3:00 : **Break**
- * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
-   * ["Let's Fix HAL!" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#lets-fix-hal)
-   * ["Try Ionic Framework In Your Next Mobile App" by John Bohannon](https://github.com/RESTFest/2017-Greenville/wiki/John-Bohannon#proposed-talk)
-   * [["Stop burning your customers and users" by Michael Hibay | Michael Hibay]]
-   * [[ Email aliasing (Throttlehq.com) by AJ Danelz | Andrew John Danelz ]]
-   * [[ How Vimeo's API handles complex video privacy | Aaron Hedges ]]
-   * [[ Why to AVOID AWS API Gateway and Lambdas | Owen Rubel ]]
-   * [[ REST is Easy! by Joshua T Kalis | Joshua T Kalis ]]
-   * [[ Legacy Code & Testing by Ryan Maas | Ryan Maas ]]
-   * [[ Working at a Small Company by Daniel Carton | Daniel Carton ]]
-   * [[ Hello RESTFest - Robby Flair | Robby Flair ]]
-   * [[Alex Berk | alex-berk]]
- * 4:30 - 5:00 - Daily WrapUp
- * 5:00 - 7:00 : **Open time**  
-                 [[Dinner Suggestions|Dinner-Suggestions]]
- * 6:00 – Coffee + Donut Bar opens (in conference venue)
- * 7:00 - 8:30 : RESTFest Keynote
- * 8:30 - 10:00 : [[Board Game Night|Board-Games]]
-
 ### Saturday, TalkDay ([[5in5|Five-in-Five]] & [[Feature Talks|Featured-Talk]])
 
 Today is when [[Everyone Talks and Everyone Listens|WhatIsRESTFest#everyone-speaks-everyone-listens]]. All attendees have the oppty to share their thoughts and ideas in an open, supportive and positive environment of collaboration.
@@ -135,3 +92,46 @@ HackDay is a chance for all RESTFest participants to join together an collaborat
  * 1:30 - 4:00 : Hack Session
  * 4:00 - 5:00 : Stand-Ups, Demos
  * 5:00 - 10:00 : [[GET /Greenville Crawl | Get-Greenville]]
+
+### Friday, [[StackDay|StackDay]] & [[Keynote|Keynote]]
+
+StackDay is a chance for all of us to show off cool tools and libraries we use when working on the Web. If you'be built some tools, show them off! If you really enjoy working with some platform, libraries, or other tools we'd love to learn more about them and how you use them.
+
+Friday night is also when we host the [[Keynote]]. This year's talk is "Time to Redecentralise the Web" by [[Irina Bolychevsky|https://twitter.com/shevski]].
+
+Finally, Friday night is [[GameNight]]. Bring your family-friendly board games and card games for a night of fun.
+
+ * 8:30 - 9:00 : Welcome, Breakfast
+ * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
+   * [Subscribe to the API design programatically by Adam Kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
+   * [CQRS + Rest by Matt Bishop](https://github.com/RESTFest/2017-Greenville/wiki/Matt-Bishop#cqrs--rest--)
+   * [LuxUI by Joshua Kalis](https://github.com/RESTFest/2017-Greenville/wiki/Joshua-T-Kalis#luxui-possible-feature-talk)
+ * 10:30 - 10:45 : **Break**
+ * 10:45 - 12:00 : [[StackDay Talks|Stack-Day-Talk]]
+   * [IOT API Management Framework Demo by Owen Rubel](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel#iot-api-management-framework-demo---stackday)
+   * [Un-dux your Front-end by Nate Abele](https://github.com/RESTFest/2017-Greenville/wiki/Nate-Abele)
+   * [RESTful WordPress in 2017 by Doug Cone](https://github.com/RESTFest/2017-Greenville/wiki/Doug-Cone#restful-in-wordpress-in-2017---featured-20m-or-5in5)
+ * 12:00 - 1:00 : **Lunch**
+ * 1:00 - 2:30 : [[Feature Talks|Featured-Talk]]
+   * [Resource Modeling for Robust APIs by Shawn Schantz](https://github.com/RESTFest/2017-Greenville/wiki/Shawn-Schantz#feature-talk-resource-modeling-for-robust-rest-apis)
+   * ["REST Community Service" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#rest-community-service)
+   * ["API that we need" by Alexander Semerenko](https://github.com/RESTFest/2017-Greenville/wiki/API-that-we-need-by-Alex-Semerenko)
+ * 2:30 - 3:00 : **Break**
+ * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
+   * ["Let's Fix HAL!" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#lets-fix-hal)
+   * ["Try Ionic Framework In Your Next Mobile App" by John Bohannon](https://github.com/RESTFest/2017-Greenville/wiki/John-Bohannon#proposed-talk)
+   * [["Stop burning your customers and users" by Michael Hibay | Michael Hibay]]
+   * [[ Email aliasing (Throttlehq.com) by AJ Danelz | Andrew John Danelz ]]
+   * [[ How Vimeo's API handles complex video privacy | Aaron Hedges ]]
+   * [[ Why to AVOID AWS API Gateway and Lambdas | Owen Rubel ]]
+   * [[ REST is Easy! by Joshua T Kalis | Joshua T Kalis ]]
+   * [[ Legacy Code & Testing by Ryan Maas | Ryan Maas ]]
+   * [[ Working at a Small Company by Daniel Carton | Daniel Carton ]]
+   * [[ Hello RESTFest - Robby Flair | Robby Flair ]]
+   * [[Alex Berk | alex-berk]]
+ * 4:30 - 5:00 - Daily WrapUp
+ * 5:00 - 7:00 : **Open time**  
+                 [[Dinner Suggestions|Dinner-Suggestions]]
+ * 6:00 – Coffee + Donut Bar opens (in conference venue)
+ * 7:00 - 8:30 : RESTFest Keynote
+ * 8:30 - 10:00 : [[Board Game Night|Board-Games]]
