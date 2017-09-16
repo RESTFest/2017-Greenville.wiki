@@ -46,20 +46,13 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 [OTP Hot Upgrade by Eric Oestrich](https://github.com/RESTFest/2017-Greenville/wiki/Eric-Oestrich)
    * 5in5 Talk #4 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
    * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
-   * 5in5 Talk #6
-   * 5in5 Talk #7
-   * 5in5 Talk #8
    * [["Three Types of Microservice Components" -- Mike Amundsen | Mike-Amundsen]]
+   * "Open Referral: An API for Human Services" by Shelby Switzer
+   * [API Constitutions](https://github.com/apiaryio/constitutions) by Adam Kliment
    * [["Is It A Bear?" with Josh | Joshua T Kalis]]
  * 3:45 - 4:00 - **Break**
  * 4:00 - 5:00 : Final Talks and WrapUp
-   * "Open Referral: An API for Human Services" by Shelby Switzer
-   * [API Constitutions](https://github.com/apiaryio/constitutions) by Adam Kliment
-   * 5in5 Talk #3
-   * 5in5 Talk #4
-   * 5in5 Talk #5
-   * 5in5 Talk #6
-   * 5in5 Talk #7
+   * 5in5 Talks and Discussions/Panels
  * 6:30 - 9:00: **REST Fest After Party**
 
 ## Past Days
