@@ -11,6 +11,13 @@ Mike Amundsen is Director of API Architecture for CA Technologies, and part of C
 
 ## Proposed Talks
 
+### Three Types of Microservice Components [Five-In-Five](Five-In-Five)
+Talks about three different 'types' of microservices (Stateless, Persistence, and Aggregation) and why you need to design and implement each of them differently. Also reviews typical challenges of implementing components on a network including references to Michael Nyaard's _Fail-Fast_, _Circuit-Breaker_ and others patterns.
+
+ * [[Release It! | https://pragprog.com/book/mnee/release-it]]
+ * [[Microservice Architecture | http://g.mamund.com/msabook]] (Free eBook edition)
+ * [[Slides | http://mamund.site44.com/restfest/2017-09-restfest-three-ms-components.pdf]]
+
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
 
@@ -29,9 +36,3 @@ This is a short straightforward into into ALPS and attempts to answer the questi
  * [[ ALPS Draft Spec | https://tools.ietf.org/html/draft-amundsen-richardson-foster-alps-02]]
  * Slides (TBD)
 
-### Three Types of Microservice Components [Five-In-Five](Five-In-Five)
-Talks about three different 'types' of microservices (Stateless, Persistence, and Aggregation) and why you need to design and implement each of them differently. Also reviews typical challenges of implementing components on a network including references to Michael Nyaard's _Fail-Fast_, _Circuit-Breaker_ and others patterns.
-
- * [[Release It! | https://pragprog.com/book/mnee/release-it]]
- * [[Microservice Architecture | http://g.mamund.com/msabook]] (Free eBook edition)
- * [[Slides | http://mamund.site44.com/restfest/2017-09-restfest-three-ms-components.pdf]]
