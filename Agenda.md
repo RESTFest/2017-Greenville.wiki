@@ -85,7 +85,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
    * [Client <> API specifiction <> Server lifecycle by Adam kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
    * 5in5 _Something Something Networks Something_ by [[Nate Abele|Nate-Abele]]
-   * Innovating coding education and community in Greenville by [Pamela Wood Browne](https://github.com/RESTFest/2017-Greenville/wiki/Pamela-Wood-Browne)
+   * 5in5 [Innovating coding education and community in Greenville by Pamela Wood Browne](https://github.com/RESTFest/2017-Greenville/wiki/Pamela-Wood-Browne)
    * 5in5 Talk #3
    * 5in5 Talk #4 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
    * 5in5 Talk #5
