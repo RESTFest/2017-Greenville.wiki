@@ -60,7 +60,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 Talk #5
    * 5in5 Talk #6
    * 5in5 Talk #7
- * 6:00 - 9:00: **REST Fest After Party**
+ * 6:30 - 9:00: **REST Fest After Party**
 
 ## Past Days
 ### Wednesday [[Pre-Fest Workshop|Pre-Fest Workshop]]
