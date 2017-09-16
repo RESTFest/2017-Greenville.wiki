@@ -1,4 +1,4 @@
-I passionate about creating innovative coding education opportunities and thriving tech communities in South Carolina
+I'm passionate about creating innovative coding education opportunities and thriving tech communities in South Carolina
 
 Twitter: [@fancybike](http://twitter.com/fancybike)
 ***
