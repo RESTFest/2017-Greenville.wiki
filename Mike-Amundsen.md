@@ -16,7 +16,8 @@ Talks about three different 'types' of microservices (Stateless, Persistence, an
 
  * [[Release It! | https://pragprog.com/book/mnee2/release-it-second-edition]]
  * [[Microservice Architecture | http://g.mamund.com/msabook]] (Free eBook edition)
- * [[Slides | http://mamund.site44.com/restfest/2017-09-restfest-three-ms-components.pdf]]
+ * SLIDES TBD 
+<!-- [[Slides | http://mamund.site44.com/restfest/2017-09-restfest-three-ms-components.pdf]] -->
 
 <!--
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
