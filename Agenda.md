@@ -55,7 +55,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
  * 4:00 - 5:00 : Final Talks and WrapUp
    * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
    * "Open Referral: An API for Human Services" by Shelby Switzer
-   * 5in5 Talk #3
+   * [API Constitutions](https://github.com/apiaryio/constitutions)
    * 5in5 Talk #4
    * 5in5 Talk #5
    * 5in5 Talk #6
