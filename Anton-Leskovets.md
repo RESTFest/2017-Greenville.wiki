@@ -1,0 +1,1 @@
+Like to build software. Now transforming huge legacy landscape into the platform based on REST Entity-centic APIs.
