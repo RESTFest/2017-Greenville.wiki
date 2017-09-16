@@ -26,7 +26,7 @@ Life is all rainbows and ponnies when the server code, generated API description
 
 I'd like to try summarize all the moving parts in this puzzle and invoke a discussion to hear all the possible experience and opinions you have.
 
-## 5in5 [RETFul JSON](http://restfuljson.org)
+## 5in5 [RESTFul JSON](http://restfuljson.org)
 Addink links to your JSONs the pragmatical way.
 
 ## 5in5 [API Constitutions](http://github.com/apiaryio/constitutions)
