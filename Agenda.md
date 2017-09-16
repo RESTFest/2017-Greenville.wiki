@@ -45,7 +45,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 [Innovating coding education in Greenville by Pamela Wood Browne](https://github.com/RESTFest/2017-Greenville/wiki/Pamela-Wood-Browne)
    * 5in5 [OTP Hot Upgrade by Eric Oestrich](https://github.com/RESTFest/2017-Greenville/wiki/Eric-Oestrich)
    * 5in5 Talk #4 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
-   * 5in5 Talk #5
+   * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
    * 5in5 Talk #6
    * 5in5 Talk #7
    * 5in5 Talk #8
@@ -53,9 +53,9 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * [["Is It A Bear?" with Josh | Joshua T Kalis]]
  * 3:45 - 4:00 - **Break**
  * 4:00 - 5:00 : Final Talks and WrapUp
-   * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
    * "Open Referral: An API for Human Services" by Shelby Switzer
    * [API Constitutions](https://github.com/apiaryio/constitutions) by Adam Kliment
+   * 5in5 Talk #3
    * 5in5 Talk #4
    * 5in5 Talk #5
    * 5in5 Talk #6
