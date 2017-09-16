@@ -31,3 +31,7 @@ This is a short straightforward into into ALPS and attempts to answer the questi
 
 ### Three Types of Microservice Components [Five-In-Five](Five-In-Five)
 Talks about three different 'types' of microservices (Stateless, Persistence, and Aggregation) and why you need to design and implement each of them differently. Also reviews typical challenges of implementing components on a network including references to Michael Nyaard's _Fail-Fast_, _Circuit-Breaker_ and others patterns.
+
+ * [[Release It!]]
+ * [[Microservice Architecture]]
+ * [[Slides | http://mamund.site44.com/restfest/2017-09-restfest-three-ms-components.pdf]]
