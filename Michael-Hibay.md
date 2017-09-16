@@ -10,8 +10,8 @@ Where to find me:
 
 ## Proposed Talks
 
-### Lets talk more human to our APIs [Featured Talk](Featured-Talk)
-_hAPI conversations with our services, or someone else's._
+### Human Conversational Services [Featured Talk](Featured-Talk)
+_We don’t speak binary very well, so lets make computers speak our languages._
 
 We have begun to regress towards solutions with easier implementations at the expense of usability to solve difficult design problems in our APIs. Our cutting edge solutions are becoming increasingly user and consumer hostile. Instead of lowering the barrier to entry in software, we are building the walls even higher. It is time for hAPI conversations with our systems.
 
