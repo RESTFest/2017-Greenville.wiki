@@ -2,7 +2,7 @@
 
 Inventor and evangelist in love with the Web.
 
-Drank the [DesignIssues](http://www.w3.org/DesignIssues/) koolaid "back in the day" and haven't stopped trying to "finish" TimBL's great invention ever since.
+Learned so much from TimBL's [DesignIssues](http://www.w3.org/DesignIssues/) "back in the day" that I've continued working to build toward it's larger visions ever since.
 
 Also co-created this REST Fest thing.
 
