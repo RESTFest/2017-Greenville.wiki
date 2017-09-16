@@ -15,12 +15,12 @@ Today is when [[Everyone Talks and Everyone Listens|WhatIsRESTFest#everyone-spea
 
 We wrap up this year's RESTFest with our "RESTFest After Party" (details to come).
 
- * 8:30 - 9:00 : Welcome, Breakfast
- * 9:00 - 10:00 : [[Feature Talks|Featured-Talk]]
+ * 8:30 - 9:30 : Welcome, Breakfast & [Star Trek Continues!](http://startrekcontinues.com/)
+ * 9:30 - 10:30 : [[Feature Talks|Featured-Talk]]
    * [Building a MUD in Elixir by Eric Oestrich](https://github.com/RESTFest/2017-Greenville/wiki/Eric-Oestrich)
    * [The New API Pattern](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel)
- * 10:00 - 10:15 : **Break**
- * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
+ * 10:30 - 10:45 : **Break**
+ * 10:45 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
    * 5in5 [Microservices Journey by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
    * 5in5 Talk [A CRUD Design Tool](https://github.com/RESTFest/2017-Greenville/wiki/Ronnie-Mitra#a-crud-api-design-tool-fiveinfive) Ronnie Mitra
    * 5in5 Talk [Handling Developer Objections To Hypermedia](Scott-Smith) by Scott Smith
