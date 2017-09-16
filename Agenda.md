@@ -47,7 +47,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
    * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
    * [["Three Types of Microservice Components" -- Mike Amundsen | Mike-Amundsen]]
-   * "Open Referral: An API for Human Services" by Shelby Switzer
+   * ["Open Referral: An API for Human Services" by Shelby Switzer](https://github.com/RESTFest/2017-Greenville/wiki/Shelby-Switzer)
    * 5in5 slot
    * [["Is It A Bear?" with Josh | Joshua T Kalis]]
  * 3:45 - 4:00 - **Break**
