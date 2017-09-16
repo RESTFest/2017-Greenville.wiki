@@ -73,7 +73,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
    * 5in5 [Microservice tips](https://github.com/RESTFest/2017-Greenville/wiki/Randall-Randall#proposed-talks) by Randall Randall
    * 5in5 [Dev tools you might not know about](https://docs.google.com/presentation/d/1XqUl5sHib28bR036FBkXSWlxDDsQkltpJ-GZWtxakd4/edit?usp=sharing) by Mitchell Mahoney
    * 5in5 [RESTful JSON](http://restfuljson.org)
-   * 5in5 [Hypermedia as a tool] by Matthew Slesinski
+   * 5in5 Talk #10
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [["Lets talk more human to our APIs" by Michael Hibay | Michael Hibay]]
@@ -97,7 +97,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
  * 3:45 - 4:00 - **Break**
  * 4:00 - 5:00 : Final Talks and WrapUp
    * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
-   * 5in5 Talk #2
+   * "Open Referral: An API for Human Services" by Shelby Switzer
    * 5in5 Talk #3
    * 5in5 Talk #4
    * 5in5 Talk #5
