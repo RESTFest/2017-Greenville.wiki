@@ -78,7 +78,7 @@ We wrap up this year's RESTFest with our "RESTFest After Party" (details to come
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [["Lets talk more human to our APIs" by Michael Hibay | Michael Hibay]]
    * 5in5 [APIOPs Atlanta by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
-   * [Hypermedia APIs: Why Bother by Paul Kuykendall](https://goo.gl/92d5NW)
+   * 5in5 [Hypermedia APIs: Why Bother by Paul Kuykendall](https://goo.gl/92d5NW)
    * 5in5 Talk #3
    * 5in5 Talk #4
  * 2:00 - 2:15 : **Break**
