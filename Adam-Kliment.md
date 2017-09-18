@@ -1,4 +1,6 @@
-Adam is the creator of [Dredd](http://github.com/apiaryio/dredd) - the lanugage agnostic API testing framework and a BDD, specification by example and contract-driven development enthusiast. Formerly an engineer at [Apiary](http://apiary.io), now a product manager on the [API Platform](https://cloud.oracle.com/api-platform) team at Oracle.
+Adam is the creator of [Dredd](http://github.com/apiaryio/dredd) - the lanugage agnostic API testing framework. Adam is a BDD, specification by example and contract-driven development enthusiast, passionate about developer experience. 
+
+Formerly an engineer at [Apiary](http://apiary.io), now a product manager on the [API Platform](https://cloud.oracle.com/api-platform) team at Oracle.
 
 >  I don't usually code — but when I do, I do it test-first.
 
