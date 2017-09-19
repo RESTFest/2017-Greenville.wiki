@@ -1,62 +1,8 @@
 ## Agenda
 
-*NOTE* : All times are estimated, all subject to change. Feel free to edit this agenda as needed and that includes adding your talk in any open slot.
+## RESTFest 2017 is in the history books!  
+Below is the final agenda for this year's RESTFest. If you were an attendee, feel free to update the agenda and your [[People Page | people]] to make sure all this data is up-to-date. We'll "freeze" this page in a few weeks to make sure it remains available to search engines and future research.
 
-#### Add your name to the schedule!
- * Be sure to log in with your Github account in order to edit this page.
- * Replace the _placeholder_ content (e.g. "5in5 Talk #1) with your name and talk title.
- * Don't worry too much about the order within a time block, we can work that out live.
- * If you want to add a Discussion, talk to Shelby/Mike/Benjamin and we'll slot you in
- * We'll add the Feature talks to the sked late on the Thursday. If you don't see your name, see Shelby/Mike/Benjamin and we'll fix it.
-
-### Saturday, TalkDay ([[5in5|Five-in-Five]] & [[Feature Talks|Featured-Talk]])
-
-Today is when [[Everyone Talks and Everyone Listens|WhatIsRESTFest#everyone-speaks-everyone-listens]]. All attendees have the oppty to share their thoughts and ideas in an open, supportive and positive environment of collaboration.
-
-We wrap up this year's RESTFest with our "RESTFest After Party" (details to come).
-
- * 8:30 - 9:30 : Welcome, Breakfast & [Star Trek Continues!](http://startrekcontinues.com/)
- * 9:30 - 10:30 : [[Feature Talks|Featured-Talk]]
-   * [Building a MUD in Elixir by Eric Oestrich](https://github.com/RESTFest/2017-Greenville/wiki/Eric-Oestrich)
-   * [The New API Pattern](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel)
- * 10:30 - 10:45 : **Break**
- * 10:45 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-   * 5in5 [Microservices Journey by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
-   * 5in5 Talk [A CRUD Design Tool](https://github.com/RESTFest/2017-Greenville/wiki/Ronnie-Mitra#a-crud-api-design-tool-fiveinfive) Ronnie Mitra
-   * 5in5 Talk [Handling Developer Objections To Hypermedia](Scott-Smith) by Scott Smith
-   * 5in5 Talk #4 ["My friend the Postman by Doug Cone"](https://github.com/RESTFest/2017-Greenville/wiki/Doug-Cone#postman-tips---5in5)
-   * 5in5 [Beacons](https://github.com/RESTFest/2017-Greenville/wiki/Natalie-Polk#proposed-talks) by Natalie Polk
-   * 5in5 [Kanban in Software Development](https://github.com/RESTFest/2017-Greenville/wiki/Dan-Abend#proposed-talks) by Dan Abend
-   * 5in5 [Microservice tips](https://github.com/RESTFest/2017-Greenville/wiki/Randall-Randall#proposed-talks) by Randall Randall
-   * 5in5 [Dev tools you might not know about](https://docs.google.com/presentation/d/1XqUl5sHib28bR036FBkXSWlxDDsQkltpJ-GZWtxakd4/edit?usp=sharing) by Mitchell Mahoney
-   * 5in5 [RESTful JSON](http://restfuljson.org) by Adam Kliment
-   * 5in5 [Hypermedia as a Resource] by Matthew Slesinski
- * 12:00 - 1:00 : **Lunch**
- * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
-   * [["Human Conversational Services" by Michael Hibay | Michael Hibay]]
-   * 5in5 [APIOPs Atlanta by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
-   * 5in5 [Hypermedia APIs: Why Bother by Paul Kuykendall](https://goo.gl/92d5NW)
-   * 5in5 AWS Lambda Speed-of-Light Testing by [[Matt Bishop]]
-   * 5in5 [That's Not Funny!](https://docs.google.com/presentation/d/1uKKPKCarRI6bezDdWPBaIvvl8099V6yz3eRnrJuxmK4/edit?usp=sharing) by [[Ryan McAllen]]
- * 2:00 - 2:15 : **Break**
- * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-   * [Client <> API specifiction <> Server lifecycle by Adam kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
-   * 5in5 _Something Something Networks Something_ by [[Nate Abele|Nate-Abele]]
-   * 5in5 [Innovating coding education in Greenville by Pamela Wood Browne](https://github.com/RESTFest/2017-Greenville/wiki/Pamela-Wood-Browne)
-   * 5in5 [OTP Hot Upgrade by Eric Oestrich](https://github.com/RESTFest/2017-Greenville/wiki/Eric-Oestrich)
-   * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
-   * 5in5 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
-   * [["Three Types of Microservice Components" -- Mike Amundsen | Mike-Amundsen]]
-   * ["Open Referral: An API for Human Services" by Shelby Switzer](https://github.com/RESTFest/2017-Greenville/wiki/Shelby-Switzer)
-   * [["Context...y'all" by BigBlueHat (aka Benjamin Young) | bigbluehat ]]
-   * [["Is It A Bear?" with Josh | Joshua T Kalis]]
- * 3:45 - 4:00 - **Break**
- * 4:00 - 5:00 : Final Talks and WrapUp
-   * 5in5 [API Constitutions](https://github.com/apiaryio/constitutions) by Adam Kliment
-   * Additional 5in5 Talks and Discussions/Panels
- * 6:30 - 9:00: **REST Fest After Party**
-
-## Past Days
 ### Wednesday [[Pre-Fest Workshop|Pre-Fest Workshop]]
 
 The Pre-Fest Workshop is a full-day hands-on event where attendees can learn the details of building both back-end and front-end solutions for the Web. This year, the workshop is led by RESTFest alumni, [[Shelby-Switzer]] and [[Mike-Amundsen]]. 
@@ -129,3 +75,51 @@ Finally, Friday night is [[GameNight]]. Bring your family-friendly board games a
  * 6:00 – Coffee + Donut Bar opens (in conference venue)
  * 7:00 - 8:30 : RESTFest Keynote
  * 8:30 - 10:00 : [[Board Game Night|Board-Games]]
+
+### Saturday, TalkDay ([[5in5|Five-in-Five]] & [[Feature Talks|Featured-Talk]])
+
+TalkDay is when [[Everyone Talks and Everyone Listens|WhatIsRESTFest#everyone-speaks-everyone-listens]]. All attendees have the oppty to share their thoughts and ideas in an open, supportive and positive environment of collaboration.
+
+We wrap up this year's RESTFest with our "RESTFest After Party" (details to come).
+
+ * 8:30 - 9:30 : Welcome, Breakfast & [Star Trek Continues!](http://startrekcontinues.com/)
+ * 9:30 - 10:30 : [[Feature Talks|Featured-Talk]]
+   * [Building a MUD in Elixir by Eric Oestrich](https://github.com/RESTFest/2017-Greenville/wiki/Eric-Oestrich)
+   * [The New API Pattern](https://github.com/RESTFest/2017-Greenville/wiki/Owen-Rubel)
+ * 10:30 - 10:45 : **Break**
+ * 10:45 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
+   * 5in5 [Microservices Journey by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
+   * 5in5 Talk [A CRUD Design Tool](https://github.com/RESTFest/2017-Greenville/wiki/Ronnie-Mitra#a-crud-api-design-tool-fiveinfive) Ronnie Mitra
+   * 5in5 Talk [Handling Developer Objections To Hypermedia](Scott-Smith) by Scott Smith
+   * 5in5 Talk #4 ["My friend the Postman by Doug Cone"](https://github.com/RESTFest/2017-Greenville/wiki/Doug-Cone#postman-tips---5in5)
+   * 5in5 [Beacons](https://github.com/RESTFest/2017-Greenville/wiki/Natalie-Polk#proposed-talks) by Natalie Polk
+   * 5in5 [Kanban in Software Development](https://github.com/RESTFest/2017-Greenville/wiki/Dan-Abend#proposed-talks) by Dan Abend
+   * 5in5 [Microservice tips](https://github.com/RESTFest/2017-Greenville/wiki/Randall-Randall#proposed-talks) by Randall Randall
+   * 5in5 [Dev tools you might not know about](https://docs.google.com/presentation/d/1XqUl5sHib28bR036FBkXSWlxDDsQkltpJ-GZWtxakd4/edit?usp=sharing) by Mitchell Mahoney
+   * 5in5 [RESTful JSON](http://restfuljson.org) by Adam Kliment
+   * 5in5 [Hypermedia as a Resource] by Matthew Slesinski
+ * 12:00 - 1:00 : **Lunch**
+ * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
+   * [["Human Conversational Services" by Michael Hibay | Michael Hibay]]
+   * 5in5 [APIOPs Atlanta by Miguel Quintero](https://github.com/RESTFest/2017-Greenville/wiki/Miguel-Quintero#proposed-talk)
+   * 5in5 [Hypermedia APIs: Why Bother by Paul Kuykendall](https://goo.gl/92d5NW)
+   * 5in5 AWS Lambda Speed-of-Light Testing by [[Matt Bishop]]
+   * 5in5 [That's Not Funny!](https://docs.google.com/presentation/d/1uKKPKCarRI6bezDdWPBaIvvl8099V6yz3eRnrJuxmK4/edit?usp=sharing) by [[Ryan McAllen]]
+ * 2:00 - 2:15 : **Break**
+ * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
+   * [Client <> API specifiction <> Server lifecycle by Adam kliment](https://github.com/RESTFest/2017-Greenville/wiki/Adam-Kliment)
+   * 5in5 _Something Something Networks Something_ by [[Nate Abele|Nate-Abele]]
+   * 5in5 [Innovating coding education in Greenville by Pamela Wood Browne](https://github.com/RESTFest/2017-Greenville/wiki/Pamela-Wood-Browne)
+   * 5in5 [OTP Hot Upgrade by Eric Oestrich](https://github.com/RESTFest/2017-Greenville/wiki/Eric-Oestrich)
+   * ["Linksets: Links as First Class Citizens" by Erik Wilde](https://github.com/RESTFest/2017-Greenville/wiki/dret#linksets-links-as-first-class-citizens)
+   * 5in5 [Quickly setup an embedded C test framework](https://github.com/RESTFest/2017-Greenville/wiki/David-Gardner) by David Gardner
+   * [["Three Types of Microservice Components" -- Mike Amundsen | Mike-Amundsen]]
+   * ["Open Referral: An API for Human Services" by Shelby Switzer](https://github.com/RESTFest/2017-Greenville/wiki/Shelby-Switzer)
+   * [["Context...y'all" by BigBlueHat (aka Benjamin Young) | bigbluehat ]]
+   * [["Is It A Bear?" with Josh | Joshua T Kalis]]
+ * 3:45 - 4:00 - **Break**
+ * 4:00 - 5:00 : Final Talks and WrapUp
+   * 5in5 [API Constitutions](https://github.com/apiaryio/constitutions) by Adam Kliment
+   * Additional 5in5 Talks and Discussions/Panels
+ * 6:30 - 9:00: **REST Fest After Party**
+
